@@ -120,6 +120,10 @@
     "updated_at": {
       "type": "string",
       "format": "date"
+    },
+    "image": {
+      "type": "string",
+      "description": "Chemin relatif vers le rendu réel du balancer dans le dépôt."
     }
   },
   "$defs": {
