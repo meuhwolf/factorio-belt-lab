@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "description": "Matrice de tests minimale à appliquer aux candidats. Les résultats restent à renseigner par le simulateur.",
+  "default_required_checks": [
+    "geometry_no_overlap",
+    "all_entities_connected",
+    "underground_pairs_valid",
+    "underground_reach_valid_for_tier",
+    "no_unintended_bottleneck",
+    "output_flow_fairness",
+    "lane_fairness_when_claimed",
+    "throughput_limit_per_tier"
+  ],
+  "input_scenarios": [
+    {
+      "id": "all_inputs",
+      "description": "Toutes les entrées alimentées simultanément."
+    },
+    {
+      "id": "each_input_alone",
+      "description": "Chaque entrée alimentée seule."
+    },
+    {
+      "id": "all_non_empty_input_subsets",
+      "description": "Toutes les combinaisons non vides d'entrées."
+    },
+    {
+      "id": "uneven_input_rates",
+      "description": "Débits d'entrée inégaux."
+    }
+  ],
+  "output_scenarios": [
+    {
+      "id": "all_outputs_open",
+      "description": "Toutes les sorties disponibles."
+    },
+    {
+      "id": "each_output_blocked",
+      "description": "Chaque sortie bloquée individuellement."
+    }
+  ],
+  "status_policy": {
+    "theoretical": "Contrôles structurels et calculs préliminaires seulement.",
+    "simulated": "Tous les scénarios obligatoires du simulateur ont réussi.",
+    "in_game_tested": "Essai réel dans Factorio documenté avec version du jeu et conditions.",
+    "rejected": "Au moins un contrôle obligatoire a échoué."
+  },
+  "note": "Les cas qui prétendent tester la priorité, l'équilibrage des voies ou le throughput-unlimited nécessitent des tests spécialisés supplémentaires."
+}
