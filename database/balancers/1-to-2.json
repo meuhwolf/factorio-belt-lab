@@ -9,11 +9,13 @@
   "status": "theoretical",
   "game_version": "2.0+ Space Age",
   "notes": [
-    "Un répartiteur de même tier que les tapis divise le flux en deux parts égales lorsque les deux sorties sont libres.",
-    "Débit total conservé : chaque sortie reçoit 50 % du flux disponible, soit la moitié du débit nominal d'un tapis.",
-    "Si une sortie est bloquée, le répartiteur peut rediriger le flux vers l'autre sortie ; l'équilibre 50/50 ne s'applique alors plus.",
-    "À confirmer en jeu avant le statut in_game_tested."
+    "Disposition compacte : un répartiteur orienté sud, une entrée raccordée sur son côté gauche et deux sorties.",
+    "Le répartiteur distribue les objets en relation 1:1 entre les deux sorties lorsque les deux sorties peuvent accepter le flux.",
+    "Les deux voies sont conservées : la voie gauche de l'entrée alimente les voies gauches des sorties et la voie droite alimente les voies droites.",
+    "Les coordonnées sont les centres d'entités du blueprint Factorio, relatives au centre du répartiteur.",
+    "Géométrie préparée théoriquement ; import et test en jeu non encore effectués."
   ],
+  "coordinate_system": "Factorio blueprint entity center coordinates; direction 4 = south in Factorio 2.0",
   "variants": {
     "yellow": {
       "status": "theoretical",
@@ -23,40 +25,47 @@
       },
       "entities": [
         {
+          "type": "transport_belt",
+          "name": "transport-belt",
+          "x": -0.5,
+          "y": -0.5,
+          "direction": "south",
+          "tier": "yellow",
+          "role": "input"
+        },
+        {
           "type": "splitter",
-          "x": 0.5,
-          "y": 1,
-          "direction": "north",
-          "tier": "yellow"
-        },
-        {
-          "type": "transport_belt",
-          "x": 0.5,
-          "y": 0,
-          "direction": "north",
-          "tier": "yellow"
-        },
-        {
-          "type": "transport_belt",
+          "name": "splitter",
           "x": 0,
-          "y": 2,
-          "direction": "north",
-          "tier": "yellow"
+          "y": 0.5,
+          "direction": "south",
+          "tier": "yellow",
+          "role": "split"
         },
         {
           "type": "transport_belt",
-          "x": 1,
-          "y": 2,
-          "direction": "north",
-          "tier": "yellow"
+          "name": "transport-belt",
+          "x": -0.5,
+          "y": 1.5,
+          "direction": "south",
+          "tier": "yellow",
+          "role": "output-left"
+        },
+        {
+          "type": "transport_belt",
+          "name": "transport-belt",
+          "x": 0.5,
+          "y": 1.5,
+          "direction": "south",
+          "tier": "yellow",
+          "role": "output-right"
         }
       ],
       "metrics": {
         "splitters": 1,
         "belts": 3,
         "underground_endpoints": 0,
-        "throughput_unlimited": true,
-        "output_share": "50% / 50%"
+        "output_share": "1:1 when both outputs are available"
       }
     },
     "red": {
@@ -67,40 +76,47 @@
       },
       "entities": [
         {
+          "type": "transport_belt",
+          "name": "fast-transport-belt",
+          "x": -0.5,
+          "y": -0.5,
+          "direction": "south",
+          "tier": "red",
+          "role": "input"
+        },
+        {
           "type": "splitter",
-          "x": 0.5,
-          "y": 1,
-          "direction": "north",
-          "tier": "red"
-        },
-        {
-          "type": "transport_belt",
-          "x": 0.5,
-          "y": 0,
-          "direction": "north",
-          "tier": "red"
-        },
-        {
-          "type": "transport_belt",
+          "name": "fast-splitter",
           "x": 0,
-          "y": 2,
-          "direction": "north",
-          "tier": "red"
+          "y": 0.5,
+          "direction": "south",
+          "tier": "red",
+          "role": "split"
         },
         {
           "type": "transport_belt",
-          "x": 1,
-          "y": 2,
-          "direction": "north",
-          "tier": "red"
+          "name": "fast-transport-belt",
+          "x": -0.5,
+          "y": 1.5,
+          "direction": "south",
+          "tier": "red",
+          "role": "output-left"
+        },
+        {
+          "type": "transport_belt",
+          "name": "fast-transport-belt",
+          "x": 0.5,
+          "y": 1.5,
+          "direction": "south",
+          "tier": "red",
+          "role": "output-right"
         }
       ],
       "metrics": {
         "splitters": 1,
         "belts": 3,
         "underground_endpoints": 0,
-        "throughput_unlimited": true,
-        "output_share": "50% / 50%"
+        "output_share": "1:1 when both outputs are available"
       }
     },
     "blue": {
@@ -111,40 +127,47 @@
       },
       "entities": [
         {
+          "type": "transport_belt",
+          "name": "express-transport-belt",
+          "x": -0.5,
+          "y": -0.5,
+          "direction": "south",
+          "tier": "blue",
+          "role": "input"
+        },
+        {
           "type": "splitter",
-          "x": 0.5,
-          "y": 1,
-          "direction": "north",
-          "tier": "blue"
-        },
-        {
-          "type": "transport_belt",
-          "x": 0.5,
-          "y": 0,
-          "direction": "north",
-          "tier": "blue"
-        },
-        {
-          "type": "transport_belt",
+          "name": "express-splitter",
           "x": 0,
-          "y": 2,
-          "direction": "north",
-          "tier": "blue"
+          "y": 0.5,
+          "direction": "south",
+          "tier": "blue",
+          "role": "split"
         },
         {
           "type": "transport_belt",
-          "x": 1,
-          "y": 2,
-          "direction": "north",
-          "tier": "blue"
+          "name": "express-transport-belt",
+          "x": -0.5,
+          "y": 1.5,
+          "direction": "south",
+          "tier": "blue",
+          "role": "output-left"
+        },
+        {
+          "type": "transport_belt",
+          "name": "express-transport-belt",
+          "x": 0.5,
+          "y": 1.5,
+          "direction": "south",
+          "tier": "blue",
+          "role": "output-right"
         }
       ],
       "metrics": {
         "splitters": 1,
         "belts": 3,
         "underground_endpoints": 0,
-        "throughput_unlimited": true,
-        "output_share": "50% / 50%"
+        "output_share": "1:1 when both outputs are available"
       }
     },
     "turbo": {
@@ -155,40 +178,47 @@
       },
       "entities": [
         {
+          "type": "transport_belt",
+          "name": "turbo-transport-belt",
+          "x": -0.5,
+          "y": -0.5,
+          "direction": "south",
+          "tier": "turbo",
+          "role": "input"
+        },
+        {
           "type": "splitter",
-          "x": 0.5,
-          "y": 1,
-          "direction": "north",
-          "tier": "turbo"
-        },
-        {
-          "type": "transport_belt",
-          "x": 0.5,
-          "y": 0,
-          "direction": "north",
-          "tier": "turbo"
-        },
-        {
-          "type": "transport_belt",
+          "name": "turbo-splitter",
           "x": 0,
-          "y": 2,
-          "direction": "north",
-          "tier": "turbo"
+          "y": 0.5,
+          "direction": "south",
+          "tier": "turbo",
+          "role": "split"
         },
         {
           "type": "transport_belt",
-          "x": 1,
-          "y": 2,
-          "direction": "north",
-          "tier": "turbo"
+          "name": "turbo-transport-belt",
+          "x": -0.5,
+          "y": 1.5,
+          "direction": "south",
+          "tier": "turbo",
+          "role": "output-left"
+        },
+        {
+          "type": "transport_belt",
+          "name": "turbo-transport-belt",
+          "x": 0.5,
+          "y": 1.5,
+          "direction": "south",
+          "tier": "turbo",
+          "role": "output-right"
         }
       ],
       "metrics": {
         "splitters": 1,
         "belts": 3,
         "underground_endpoints": 0,
-        "throughput_unlimited": true,
-        "output_share": "50% / 50%"
+        "output_share": "1:1 when both outputs are available"
       }
     }
   }
