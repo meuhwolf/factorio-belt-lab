@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "belt-1-8-pending",
+  "name": "1 vers 8 — à compléter",
+  "inputs": 1,
+  "outputs": 8,
+  "kind": "belt",
+  "status": "awaiting_design",
+  "notes": [
+    "Fichier préparé en attente du schéma réel.",
+    "Aucune géométrie ni performance n'est supposée."
+  ],
+  "variants": {
+    "yellow": {
+      "status": "not_designed"
+    },
+    "red": {
+      "status": "not_designed"
+    },
+    "blue": {
+      "status": "not_designed"
+    },
+    "turbo": {
+      "status": "not_designed"
+    }
+  },
+  "image": "assets/balancers/1-to-8/balancer-1-to-8.jpg"
+}
