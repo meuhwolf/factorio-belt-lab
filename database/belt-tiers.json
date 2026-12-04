@@ -1,0 +1,66 @@
+{
+  "game": "Factorio",
+  "expansion": "Space Age",
+  "game_version_target": "2.0+",
+  "units": {
+    "throughput": "items_per_second",
+    "underground_reach": "maximum_gap_tiles_between_endpoints"
+  },
+  "tiers": {
+    "yellow": {
+      "label": "Jaune",
+      "belt": "transport-belt",
+      "underground": "underground-belt",
+      "splitter": "splitter",
+      "throughput_items_per_second": 15,
+      "throughput_per_lane_items_per_second": 7.5,
+      "underground_max_gap_tiles": 4,
+      "speed_tiles_per_second": 1.875
+    },
+    "red": {
+      "label": "Rouge",
+      "belt": "fast-transport-belt",
+      "underground": "fast-underground-belt",
+      "splitter": "fast-splitter",
+      "throughput_items_per_second": 30,
+      "throughput_per_lane_items_per_second": 15,
+      "underground_max_gap_tiles": 6,
+      "speed_tiles_per_second": 3.75
+    },
+    "blue": {
+      "label": "Bleu",
+      "belt": "express-transport-belt",
+      "underground": "express-underground-belt",
+      "splitter": "express-splitter",
+      "throughput_items_per_second": 45,
+      "throughput_per_lane_items_per_second": 22.5,
+      "underground_max_gap_tiles": 8,
+      "speed_tiles_per_second": 5.625
+    },
+    "turbo": {
+      "label": "Turbo",
+      "belt": "turbo-transport-belt",
+      "underground": "turbo-underground-belt",
+      "splitter": "turbo-splitter",
+      "throughput_items_per_second": 60,
+      "throughput_per_lane_items_per_second": 30,
+      "underground_max_gap_tiles": 10,
+      "speed_tiles_per_second": 7.5
+    }
+  },
+  "notes": [
+    "Débits nominaux de base à densité normale, sans empilement d'objets Space Age.",
+    "Le débit d'un montage dépend aussi des répartiteurs, des voies, des connexions et des conditions d'entrée/sortie.",
+    "Les longueurs souterraines sont exprimées ici comme l'écart maximal entre les deux extrémités, conformément à la terminologie du wiki."
+  ],
+  "sources": [
+    {
+      "label": "Factorio Wiki — Belt transport system",
+      "url": "https://wiki.factorio.com/Transport_network"
+    },
+    {
+      "label": "Factorio Wiki — Turbo underground belt",
+      "url": "https://wiki.factorio.com/Turbo_underground_belt"
+    }
+  ]
+}
