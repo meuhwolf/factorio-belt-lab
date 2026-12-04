@@ -32,6 +32,15 @@
       "kind": "belt",
       "status": "theoretical",
       "name": "1 vers 2 — répartiteur simple"
+    },
+    {
+      "id": "1-to-3-tu-raynquist-prototype",
+      "file": "database/balancers/1-to-3.json",
+      "inputs": 1,
+      "outputs": 3,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "1 vers 3 — répartiteur TU compact"
     }
   ],
   "policy": "Un balancer n'est ajouté ici qu'après création de sa fiche détaillée. Le statut de chaque tier est suivi séparément."
