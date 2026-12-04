@@ -1,0 +1,320 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/meuhwolf/factorio-belt-lab/main/schemas/balancer.schema.json",
+  "title": "Factorio Belt Lab balancer",
+  "description": "Schéma d'une conception de balancer Factorio, avec données par tier de tapis.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "inputs",
+    "outputs",
+    "kind",
+    "origin",
+    "status",
+    "game_version",
+    "variants"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[1-9]-to-[1-9](-[a-z0-9-]+)?$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "inputs": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9
+    },
+    "outputs": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "belt",
+        "lane",
+        "throughput_unlimited",
+        "priority",
+        "other"
+      ]
+    },
+    "origin": {
+      "type": "string",
+      "enum": [
+        "original",
+        "community",
+        "adapted"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "theoretical",
+        "simulated",
+        "in_game_tested",
+        "rejected"
+      ]
+    },
+    "game_version": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "variants": {
+      "type": "object",
+      "properties": {
+        "yellow": {
+          "$ref": "#/$defs/variant"
+        },
+        "red": {
+          "$ref": "#/$defs/variant"
+        },
+        "blue": {
+          "$ref": "#/$defs/variant"
+        },
+        "turbo": {
+          "$ref": "#/$defs/variant"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "url"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "$defs": {
+    "variant": {
+      "type": "object",
+      "required": [
+        "status",
+        "entities",
+        "metrics"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "not_designed",
+            "theoretical",
+            "simulated",
+            "in_game_tested",
+            "rejected"
+          ]
+        },
+        "grid": {
+          "type": "object",
+          "properties": {
+            "width": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "width",
+            "height"
+          ],
+          "additionalProperties": false
+        },
+        "entities": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "type",
+              "name",
+              "x",
+              "y",
+              "direction"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "transport_belt",
+                  "underground_belt",
+                  "splitter"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "direction": {
+                "type": "string",
+                "enum": [
+                  "north",
+                  "east",
+                  "south",
+                  "west"
+                ]
+              },
+              "underground_pair": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "settings": {
+                "type": "object"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "metrics": {
+          "type": "object",
+          "properties": {
+            "splitters": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "belts": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "underground_endpoints": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "theoretical_input_items_per_second": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "theoretical_output_items_per_second": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "footprint_tiles": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            }
+          },
+          "required": [
+            "splitters",
+            "belts",
+            "underground_endpoints"
+          ],
+          "additionalProperties": false
+        },
+        "simulation": {
+          "type": "object",
+          "properties": {
+            "engine": {
+              "type": "string"
+            },
+            "result": {
+              "type": "string",
+              "enum": [
+                "not_run",
+                "passed",
+                "failed"
+              ]
+            },
+            "test_cases": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "report": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "in_game_test": {
+          "type": "object",
+          "properties": {
+            "tested": {
+              "type": "boolean"
+            },
+            "game_version": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "tester": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "notes": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
