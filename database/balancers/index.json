@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "game_version_target": "Factorio 2.0+ Space Age",
+  "description": "Catalogue des balancers conçus et vérifiés par tier.",
+  "coverage": {
+    "min_inputs": 1,
+    "max_inputs": 9,
+    "min_outputs": 1,
+    "max_outputs": 9,
+    "tiers": [
+      "yellow",
+      "red",
+      "blue",
+      "turbo"
+    ]
+  },
+  "items": [],
+  "policy": "Un balancer n'est ajouté ici qu'après création de sa fiche détaillée. Le statut de chaque tier est suivi séparément."
+}
