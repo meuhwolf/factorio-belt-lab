@@ -41,6 +41,60 @@
       "kind": "belt",
       "status": "theoretical",
       "name": "1 vers 3 — répartiteur TU compact"
+    },
+    {
+      "id": "belt-1-4-pending",
+      "file": "database/balancers/1-to-4.json",
+      "inputs": 1,
+      "outputs": 4,
+      "kind": "belt",
+      "status": "awaiting_design",
+      "name": "1 vers 4 — à compléter"
+    },
+    {
+      "id": "belt-1-5-pending",
+      "file": "database/balancers/1-to-5.json",
+      "inputs": 1,
+      "outputs": 5,
+      "kind": "belt",
+      "status": "awaiting_design",
+      "name": "1 vers 5 — à compléter"
+    },
+    {
+      "id": "belt-1-6-pending",
+      "file": "database/balancers/1-to-6.json",
+      "inputs": 1,
+      "outputs": 6,
+      "kind": "belt",
+      "status": "awaiting_design",
+      "name": "1 vers 6 — à compléter"
+    },
+    {
+      "id": "belt-1-7-pending",
+      "file": "database/balancers/1-to-7.json",
+      "inputs": 1,
+      "outputs": 7,
+      "kind": "belt",
+      "status": "awaiting_design",
+      "name": "1 vers 7 — à compléter"
+    },
+    {
+      "id": "belt-1-8-pending",
+      "file": "database/balancers/1-to-8.json",
+      "inputs": 1,
+      "outputs": 8,
+      "kind": "belt",
+      "status": "awaiting_design",
+      "name": "1 vers 8 — à compléter"
+    },
+    {
+      "id": "belt-1-9-pending",
+      "file": "database/balancers/1-to-9.json",
+      "inputs": 1,
+      "outputs": 9,
+      "kind": "belt",
+      "status": "awaiting_design",
+      "name": "1 vers 9 — à compléter"
     }
   ],
   "policy": "Un balancer n'est ajouté ici qu'après création de sa fiche détaillée. Le statut de chaque tier est suivi séparément."
