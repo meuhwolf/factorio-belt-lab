@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "id": "belt-1-2-single-splitter",
+  "name": "1 vers 2 — répartiteur simple",
+  "inputs": 1,
+  "outputs": 2,
+  "kind": "belt",
+  "origin": "original",
+  "status": "theoretical",
+  "game_version": "2.0+ Space Age",
+  "notes": [
+    "Un répartiteur de même tier que les tapis divise le flux en deux parts égales lorsque les deux sorties sont libres.",
+    "Débit total conservé : chaque sortie reçoit 50 % du flux disponible, soit la moitié du débit nominal d'un tapis.",
+    "Si une sortie est bloquée, le répartiteur peut rediriger le flux vers l'autre sortie ; l'équilibre 50/50 ne s'applique alors plus.",
+    "À confirmer en jeu avant le statut in_game_tested."
+  ],
+  "variants": {
+    "yellow": {
+      "status": "theoretical",
+      "grid": {
+        "width": 2,
+        "height": 3
+      },
+      "entities": [
+        {
+          "type": "splitter",
+          "x": 0.5,
+          "y": 1,
+          "direction": "north",
+          "tier": "yellow"
+        },
+        {
+          "type": "transport_belt",
+          "x": 0.5,
+          "y": 0,
+          "direction": "north",
+          "tier": "yellow"
+        },
+        {
+          "type": "transport_belt",
+          "x": 0,
+          "y": 2,
+          "direction": "north",
+          "tier": "yellow"
+        },
+        {
+          "type": "transport_belt",
+          "x": 1,
+          "y": 2,
+          "direction": "north",
+          "tier": "yellow"
+        }
+      ],
+      "metrics": {
+        "splitters": 1,
+        "belts": 3,
+        "underground_endpoints": 0,
+        "throughput_unlimited": true,
+        "output_share": "50% / 50%"
+      }
+    },
+    "red": {
+      "status": "theoretical",
+      "grid": {
+        "width": 2,
+        "height": 3
+      },
+      "entities": [
+        {
+          "type": "splitter",
+          "x": 0.5,
+          "y": 1,
+          "direction": "north",
+          "tier": "red"
+        },
+        {
+          "type": "transport_belt",
+          "x": 0.5,
+          "y": 0,
+          "direction": "north",
+          "tier": "red"
+        },
+        {
+          "type": "transport_belt",
+          "x": 0,
+          "y": 2,
+          "direction": "north",
+          "tier": "red"
+        },
+        {
+          "type": "transport_belt",
+          "x": 1,
+          "y": 2,
+          "direction": "north",
+          "tier": "red"
+        }
+      ],
+      "metrics": {
+        "splitters": 1,
+        "belts": 3,
+        "underground_endpoints": 0,
+        "throughput_unlimited": true,
+        "output_share": "50% / 50%"
+      }
+    },
+    "blue": {
+      "status": "theoretical",
+      "grid": {
+        "width": 2,
+        "height": 3
+      },
+      "entities": [
+        {
+          "type": "splitter",
+          "x": 0.5,
+          "y": 1,
+          "direction": "north",
+          "tier": "blue"
+        },
+        {
+          "type": "transport_belt",
+          "x": 0.5,
+          "y": 0,
+          "direction": "north",
+          "tier": "blue"
+        },
+        {
+          "type": "transport_belt",
+          "x": 0,
+          "y": 2,
+          "direction": "north",
+          "tier": "blue"
+        },
+        {
+          "type": "transport_belt",
+          "x": 1,
+          "y": 2,
+          "direction": "north",
+          "tier": "blue"
+        }
+      ],
+      "metrics": {
+        "splitters": 1,
+        "belts": 3,
+        "underground_endpoints": 0,
+        "throughput_unlimited": true,
+        "output_share": "50% / 50%"
+      }
+    },
+    "turbo": {
+      "status": "theoretical",
+      "grid": {
+        "width": 2,
+        "height": 3
+      },
+      "entities": [
+        {
+          "type": "splitter",
+          "x": 0.5,
+          "y": 1,
+          "direction": "north",
+          "tier": "turbo"
+        },
+        {
+          "type": "transport_belt",
+          "x": 0.5,
+          "y": 0,
+          "direction": "north",
+          "tier": "turbo"
+        },
+        {
+          "type": "transport_belt",
+          "x": 0,
+          "y": 2,
+          "direction": "north",
+          "tier": "turbo"
+        },
+        {
+          "type": "transport_belt",
+          "x": 1,
+          "y": 2,
+          "direction": "north",
+          "tier": "turbo"
+        }
+      ],
+      "metrics": {
+        "splitters": 1,
+        "belts": 3,
+        "underground_endpoints": 0,
+        "throughput_unlimited": true,
+        "output_share": "50% / 50%"
+      }
+    }
+  }
+}
