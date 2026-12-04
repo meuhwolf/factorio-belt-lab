@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "belt-1-1-straight",
+  "name": "1 vers 1 — passage direct",
+  "inputs": 1,
+  "outputs": 1,
+  "kind": "belt",
+  "origin": "original",
+  "status": "theoretical",
+  "game_version": "2.0+ Space Age",
+  "notes": [
+    "Aucun répartiteur : une ligne droite conserve tout le débit de l'entrée.",
+    "Équilibrage trivial : l'unique sortie reçoit 100 % du flux disponible.",
+    "À confirmer en jeu avant de passer au statut in_game_tested."
+  ],
+  "variants": {
+    "yellow": {
+      "status": "theoretical",
+      "grid": {
+        "width": 1,
+        "height": 1
+      },
+      "entities": [
+        {
+          "type": "transport_belt",
+          "x": 0,
+          "y": 0,
+          "direction": "north"
+        }
+      ],
+      "metrics": {
+        "splitters": 0,
+        "belts": 1,
+        "underground_endpoints": 0,
+        "throughput_unlimited": true,
+        "output_share": "100%"
+      }
+    },
+    "red": {
+      "status": "theoretical",
+      "grid": {
+        "width": 1,
+        "height": 1
+      },
+      "entities": [
+        {
+          "type": "transport_belt",
+          "x": 0,
+          "y": 0,
+          "direction": "north"
+        }
+      ],
+      "metrics": {
+        "splitters": 0,
+        "belts": 1,
+        "underground_endpoints": 0,
+        "throughput_unlimited": true,
+        "output_share": "100%"
+      }
+    },
+    "blue": {
+      "status": "theoretical",
+      "grid": {
+        "width": 1,
+        "height": 1
+      },
+      "entities": [
+        {
+          "type": "transport_belt",
+          "x": 0,
+          "y": 0,
+          "direction": "north"
+        }
+      ],
+      "metrics": {
+        "splitters": 0,
+        "belts": 1,
+        "underground_endpoints": 0,
+        "throughput_unlimited": true,
+        "output_share": "100%"
+      }
+    },
+    "turbo": {
+      "status": "theoretical",
+      "grid": {
+        "width": 1,
+        "height": 1
+      },
+      "entities": [
+        {
+          "type": "transport_belt",
+          "x": 0,
+          "y": 0,
+          "direction": "north"
+        }
+      ],
+      "metrics": {
+        "splitters": 0,
+        "belts": 1,
+        "underground_endpoints": 0,
+        "throughput_unlimited": true,
+        "output_share": "100%"
+      }
+    }
+  }
+}
