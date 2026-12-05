@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
   "id": "5-to-8",
-  "name": "5 vers 8 — balancer",
+  "name": "5 vers 8 — balancer classique",
   "inputs": 5,
   "outputs": 8,
   "kind": "belt",
   "origin": "community",
   "status": "theoretical",
   "game_version": "2.0.69",
-  "description": "Dimensions : 8 × 14 cases. Composition : 55 tapis, 18 répartiteurs et 10 tapis souterrains. Compatibilité souterraine : red, blue, turbo. Une variante jaune séparée est répertoriée dans le dossier downgrades. Balancer équilibré, mais non TU. Plan de Raynquist, livre fall 2025, non testé dans ce projet.",
+  "description": "Dimensions : 8 × 14 cases. Composition : 55 tapis, 18 répartiteurs et 10 tapis souterrains. Compatibilité : red, blue, turbo. Balancer classique. Source : livre Raynquist « balancer book (fall 2025) » sur FactorioBin.",
   "sources": [
     {
-      "label": "Raynquist's Belt Balancers Fall 2025 — fiche vérifiée",
-      "url": "https://www.factorioblueprints.org/belt-balancers/5-to-8-balancer/"
+      "label": "Raynquist — 5-8 — FactorioBin Fall 2025",
+      "url": "https://factoriobin.com/post/cgn0od/65"
     }
   ],
   "variants": {},
-  "image": "https://www.factorioblueprints.org/media/MED-BAL-balancer-5-to-8-full.webp",
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-65.jpg",
   "statistics_by_tier": {
     "yellow": {
-      "splitters": 18,
-      "underground_belts": 10,
-      "belts": 55,
-      "compatible": "Variante séparée"
+      "splitters": null,
+      "underground_belts": null,
+      "belts": null,
+      "compatible": "Non"
     },
     "red": {
       "splitters": 18,
