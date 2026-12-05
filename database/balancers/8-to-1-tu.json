@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "8-to-1-tu",
+  "name": "8 vers 1 — balancer TU",
+  "inputs": 8,
+  "outputs": 1,
+  "kind": "throughput_unlimited",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 8 × 6 cases. Composition : 13 tapis, 7 répartiteurs et 0 tapis souterrains. Compatibilité : yellow, red, blue, turbo. Balancer à débit illimité (TU). Source : livre Raynquist « balancer book (fall 2025) » sur FactorioBin.",
+  "sources": [
+    {
+      "label": "Raynquist — 8-1 TU balancer — FactorioBin",
+      "url": "https://factoriobin.com/post/cgn0od/92"
+    }
+  ],
+  "variants": {},
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-92.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "belts": 13,
+      "splitters": 7,
+      "underground_belts": 0,
+      "compatible": "Oui"
+    },
+    "red": {
+      "belts": 13,
+      "splitters": 7,
+      "underground_belts": 0,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "belts": 13,
+      "splitters": 7,
+      "underground_belts": 0,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "belts": 13,
+      "splitters": 7,
+      "underground_belts": 0,
+      "compatible": "Oui"
+    }
+  }
+}
