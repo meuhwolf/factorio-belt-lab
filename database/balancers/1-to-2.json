@@ -194,5 +194,31 @@
         "underground_endpoints": 0
       }
     }
+  },
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    },
+    "red": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    },
+    "blue": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    },
+    "turbo": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    }
   }
 }
