@@ -1,0 +1,38 @@
+{
+  "id": "belt-2-4-tu",
+  "name": "2 vers 4 — balancer TU",
+  "inputs": 2,
+  "outputs": 4,
+  "kind": "belt",
+  "origin": {
+    "designer": "Raynquist",
+    "book": "balancer book (fall 2025)",
+    "source": "https://factoriobin.com/post/cgn0od/17",
+    "blueprint_game_version": "2.0.69"
+  },
+  "status": "theoretical",
+  "type": "TU",
+  "footprint_tiles": {
+    "width": 4,
+    "height": 6
+  },
+  "notes": [
+    "TU : garantit le débit maximal même lorsque toutes les entrées ou sorties ne sont pas utilisées.",
+    "Plan et aperçu issus du livre FactorioBin de Raynquist. Le montage n'a pas encore été testé dans ce projet."
+  ],
+  "variants": {
+    "yellow": {
+      "status": "theoretical"
+    },
+    "red": {
+      "status": "theoretical"
+    },
+    "blue": {
+      "status": "theoretical"
+    },
+    "turbo": {
+      "status": "theoretical"
+    }
+  },
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-17.jpg"
+}
