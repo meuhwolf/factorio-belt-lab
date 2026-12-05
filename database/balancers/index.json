@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "game_version_target": "Factorio 2.0+ Space Age",
-  "description": "Catalogue des balancers 1 vers X, 2 vers X et 3 vers X présents dans le dépôt.",
+  "description": "Catalogue des balancers 1 vers X, 2 vers X, 3 vers X et 4 vers X présents dans le dépôt.",
   "coverage": {
     "min_inputs": 1,
-    "max_inputs": 3,
+    "max_inputs": 4,
     "min_outputs": 1,
-    "max_outputs": 9,
+    "max_outputs": 12,
     "tiers": [
       "yellow",
       "red",
@@ -275,6 +275,177 @@
       "kind": "belt",
       "status": "theoretical",
       "name": "3 vers 9 — balancer"
+    },
+    {
+      "id": "4-to-1",
+      "file": "database/balancers/4-to-1.json",
+      "inputs": 4,
+      "outputs": 1,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "4 vers 1 — balancer TU"
+    },
+    {
+      "id": "4-to-2",
+      "file": "database/balancers/4-to-2.json",
+      "inputs": 4,
+      "outputs": 2,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "4 vers 2 — balancer classique"
+    },
+    {
+      "id": "4-to-2-tu",
+      "file": "database/balancers/4-to-2-tu.json",
+      "inputs": 4,
+      "outputs": 2,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "4 vers 2 — balancer TU"
+    },
+    {
+      "id": "4-to-3-tu",
+      "file": "database/balancers/4-to-3-tu.json",
+      "inputs": 4,
+      "outputs": 3,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "4 vers 3 — balancer TU"
+    },
+    {
+      "id": "4-to-4-lane",
+      "file": "database/balancers/4-to-4-lane.json",
+      "inputs": 4,
+      "outputs": 4,
+      "kind": "lane",
+      "status": "theoretical",
+      "name": "4 vers 4 — balancer de voies"
+    },
+    {
+      "id": "4-to-4-lane-alt",
+      "file": "database/balancers/4-to-4-lane-alt.json",
+      "inputs": 4,
+      "outputs": 4,
+      "kind": "lane",
+      "status": "theoretical",
+      "name": "4 vers 4 — balancer de voies (variante)"
+    },
+    {
+      "id": "4-to-4-lane-corner",
+      "file": "database/balancers/4-to-4-lane-corner.json",
+      "inputs": 4,
+      "outputs": 4,
+      "kind": "lane",
+      "status": "theoretical",
+      "name": "4 vers 4 — balancer de voies d’angle"
+    },
+    {
+      "id": "4-to-4-tu",
+      "file": "database/balancers/4-to-4-tu.json",
+      "inputs": 4,
+      "outputs": 4,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "4 vers 4 — balancer TU"
+    },
+    {
+      "id": "4-to-4-tu-corner",
+      "file": "database/balancers/4-to-4-tu-corner.json",
+      "inputs": 4,
+      "outputs": 4,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "4 vers 4 — balancer TU d’angle"
+    },
+    {
+      "id": "4-to-4-tu-merge",
+      "file": "database/balancers/4-to-4-tu-merge.json",
+      "inputs": 4,
+      "outputs": 4,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "4 vers 4 — balancer TU de fusion"
+    },
+    {
+      "id": "4-to-4-tu-split",
+      "file": "database/balancers/4-to-4-tu-split.json",
+      "inputs": 4,
+      "outputs": 4,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "4 vers 4 — balancer TU de séparation"
+    },
+    {
+      "id": "4-to-5",
+      "file": "database/balancers/4-to-5.json",
+      "inputs": 4,
+      "outputs": 5,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "4 vers 5 — balancer"
+    },
+    {
+      "id": "4-to-6",
+      "file": "database/balancers/4-to-6.json",
+      "inputs": 4,
+      "outputs": 6,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "4 vers 6 — balancer classique"
+    },
+    {
+      "id": "4-to-6-tu",
+      "file": "database/balancers/4-to-6-tu.json",
+      "inputs": 4,
+      "outputs": 6,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "4 vers 6 — balancer TU"
+    },
+    {
+      "id": "4-to-7",
+      "file": "database/balancers/4-to-7.json",
+      "inputs": 4,
+      "outputs": 7,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "4 vers 7 — balancer"
+    },
+    {
+      "id": "4-to-8",
+      "file": "database/balancers/4-to-8.json",
+      "inputs": 4,
+      "outputs": 8,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "4 vers 8 — balancer classique"
+    },
+    {
+      "id": "4-to-8-tu",
+      "file": "database/balancers/4-to-8-tu.json",
+      "inputs": 4,
+      "outputs": 8,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "4 vers 8 — balancer TU"
+    },
+    {
+      "id": "4-to-9",
+      "file": "database/balancers/4-to-9.json",
+      "inputs": 4,
+      "outputs": 9,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "4 vers 9 — balancer"
+    },
+    {
+      "id": "4-to-12-tu",
+      "file": "database/balancers/4-to-12-tu.json",
+      "inputs": 4,
+      "outputs": 12,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "4 vers 12 — balancer TU"
     }
   ],
   "policy": "Les fiches ne contiennent que les informations disponibles. Les variantes sans géométrie documentée restent absentes."
