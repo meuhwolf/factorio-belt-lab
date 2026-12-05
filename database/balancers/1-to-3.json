@@ -1,20 +1,14 @@
 {
-  "schema_version": 1,
   "id": "1-to-3",
-  "name": "1 vers 3 — répartiteur TU compact",
+  "schema_version": 1,
+  "name": "1 vers 3",
   "inputs": 1,
   "outputs": 3,
-  "kind": "throughput_unlimited",
-  "origin": "community",
-  "status": "theoretical",
-  "game_version": "2.0.69",
-  "description": "Géométrie décodée d'un blueprint Factorio 2.0. La source annonce la compatibilité rouge, bleu et turbo et qualifie le montage de throughput-unlimited. La variante jaune n'est pas indiquée. Montage non testé dans ce projet.",
-  "sources": [
-    {
-      "label": "Raynquist's Belt Balancers Fall 2025",
-      "url": "https://www.factorioblueprints.org/belt-balancers/1-to-3-balancer/"
-    }
-  ],
+  "kind": "belt",
+  "origin": "unknown",
+  "status": "awaiting_design",
+  "game_version": "2.0+ Space Age",
+  "description": "Fiche du balancer 1 vers 3. L'image est disponible dans le dépôt, mais la géométrie des entités, les variantes par niveau de tapis et les performances n'ont pas encore été documentées dans les données vérifiées. Aucune disposition n'est inventée.",
   "variants": {},
   "image": "assets/balancers/1 to X/1-to-3/balancer-1-to-3.jpg"
 }
