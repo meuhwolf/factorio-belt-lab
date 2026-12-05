@@ -1,45 +1,45 @@
 {
   "schema_version": 1,
   "id": "6-to-3",
-  "name": "6 vers 3 — balancer TU",
+  "name": "6 vers 3 — balancer classique",
   "inputs": 6,
   "outputs": 3,
-  "kind": "throughput_unlimited",
+  "kind": "belt",
   "origin": "community",
   "status": "theoretical",
   "game_version": "2.0.69",
-  "description": "Dimensions : 10 × 12 cases. Composition : 56 tapis, 14 répartiteurs et 14 tapis souterrains. Compatibilité souterraine : red, blue, turbo. Balancer équilibré et throughput unlimited (TU). Plan de Raynquist, livre fall 2025, non testé dans ce projet.",
+  "description": "Dimensions : 7 × 6 cases. Composition : 21 tapis, 7 répartiteurs et 2 tapis souterrains. Compatibilité : yellow, red, blue, turbo. Balancer classique, non TU. Source : livre Raynquist « balancer book (fall 2025) » sur FactorioBin.",
   "sources": [
     {
-      "label": "Raynquist's Belt Balancers Fall 2025 — fiche vérifiée",
-      "url": "https://www.factorioblueprints.org/belt-balancers/6-to-3-balancer/"
+      "label": "Raynquist — 6-3 — FactorioBin Fall 2025",
+      "url": "https://factoriobin.com/post/cgn0od/70"
     }
   ],
   "variants": {},
-  "image": "https://www.factorioblueprints.org/media/MED-BAL-balancer-6-to-3-full.webp",
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-70.jpg",
   "statistics_by_tier": {
     "yellow": {
-      "splitters": 14,
-      "underground_belts": 14,
-      "belts": 56,
-      "compatible": "Non"
+      "belts": 21,
+      "splitters": 7,
+      "underground_belts": 2,
+      "compatible": "Oui"
     },
     "red": {
-      "splitters": 14,
-      "underground_belts": 14,
-      "belts": 56,
+      "belts": 21,
+      "splitters": 7,
+      "underground_belts": 2,
       "compatible": "Oui"
     },
     "blue": {
-      "splitters": 14,
-      "underground_belts": 14,
-      "belts": 56,
+      "belts": 21,
+      "splitters": 7,
+      "underground_belts": 2,
       "compatible": "Oui"
     },
     "turbo": {
-      "splitters": 14,
-      "underground_belts": 14,
-      "belts": 56,
+      "belts": 21,
+      "splitters": 7,
+      "underground_belts": 2,
       "compatible": "Oui"
     }
   }
