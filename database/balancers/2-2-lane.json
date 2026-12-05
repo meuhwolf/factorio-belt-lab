@@ -1,0 +1,38 @@
+{
+  "id": "belt-2-2-lane",
+  "name": "2 vers 2 — balancer de voies",
+  "inputs": 2,
+  "outputs": 2,
+  "kind": "belt",
+  "origin": {
+    "designer": "Raynquist",
+    "book": "balancer book (fall 2025)",
+    "source": "https://factoriobin.com/post/cgn0od/13",
+    "blueprint_game_version": "2.0.69"
+  },
+  "status": "theoretical",
+  "type": "lane",
+  "footprint_tiles": {
+    "width": 3,
+    "height": 8
+  },
+  "notes": [
+    "Lane balancer : équilibre également les deux côtés de chaque tapis.",
+    "Plan et aperçu issus du livre FactorioBin de Raynquist. Le montage n'a pas encore été testé dans ce projet."
+  ],
+  "variants": {
+    "yellow": {
+      "status": "theoretical"
+    },
+    "red": {
+      "status": "theoretical"
+    },
+    "blue": {
+      "status": "theoretical"
+    },
+    "turbo": {
+      "status": "theoretical"
+    }
+  },
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-13.jpg"
+}
