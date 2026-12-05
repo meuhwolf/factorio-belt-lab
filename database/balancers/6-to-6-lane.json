@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "6-to-6-lane",
+  "name": "6 vers 6 — balancer de voies",
+  "inputs": 6,
+  "outputs": 6,
+  "kind": "lane",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 9 × 15 cases. Composition : 61 tapis, 24 répartiteurs et 17 tapis souterrains. Compatibilité : red, blue, turbo. Équilibre les deux voies de chaque tapis. Source : livre Raynquist « balancer book (fall 2025) » sur FactorioBin.",
+  "sources": [
+    {
+      "label": "Raynquist — 6-6 lane — FactorioBin Fall 2025",
+      "url": "https://factoriobin.com/post/cgn0od/77"
+    }
+  ],
+  "variants": {},
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-77.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "belts": null,
+      "splitters": null,
+      "underground_belts": null,
+      "compatible": "Non"
+    },
+    "red": {
+      "belts": 61,
+      "splitters": 24,
+      "underground_belts": 17,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "belts": 61,
+      "splitters": 24,
+      "underground_belts": 17,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "belts": 61,
+      "splitters": 24,
+      "underground_belts": 17,
+      "compatible": "Oui"
+    }
+  }
+}
