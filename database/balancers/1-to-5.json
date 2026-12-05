@@ -8,33 +8,33 @@
   "origin": "unknown",
   "status": "awaiting_design",
   "game_version": "2.0+ Space Age",
-  "description": "Fiche du balancer 1 vers 5. L'image est disponible dans le dépôt, mais la géométrie des entités, les variantes par niveau de tapis et les performances n'ont pas encore été documentées dans les données vérifiées. Aucune disposition n'est inventée.",
+  "description": "Composition renseignée : 18 tapis, 7 répartiteurs et aucun tapis souterrain. Dimensions : 5 × 7. Compatible avec les tapis rouges, bleus et turbo.",
   "variants": {},
   "image": "assets/balancers/1 to X/1-to-5/balancer-1-to-5.jpg",
   "statistics_by_tier": {
     "yellow": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 7,
+      "underground_belts": 0,
+      "belts": 18,
+      "compatible": "Non"
     },
     "red": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 7,
+      "underground_belts": 0,
+      "belts": 18,
+      "compatible": "Oui"
     },
     "blue": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 7,
+      "underground_belts": 0,
+      "belts": 18,
+      "compatible": "Oui"
     },
     "turbo": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 7,
+      "underground_belts": 0,
+      "belts": 18,
+      "compatible": "Oui"
     }
   }
 }
