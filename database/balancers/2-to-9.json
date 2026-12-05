@@ -16,5 +16,31 @@
     }
   ],
   "variants": {},
-  "image": "assets/balancers/2 to X/2-to-9/2-to-9.jpg"
+  "image": "assets/balancers/2 to X/2-to-9/2-to-9.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    },
+    "red": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    },
+    "blue": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    },
+    "turbo": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    }
+  }
 }
