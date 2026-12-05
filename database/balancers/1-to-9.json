@@ -10,5 +10,31 @@
   "game_version": "2.0+ Space Age",
   "description": "Fiche du balancer 1 vers 9. L'image est disponible dans le dépôt, mais la géométrie des entités, les variantes par niveau de tapis et les performances n'ont pas encore été documentées dans les données vérifiées. Aucune disposition n'est inventée.",
   "variants": {},
-  "image": "assets/balancers/1 to X/1-to-9/balancer-1-to-9.jpg"
+  "image": "assets/balancers/1 to X/1-to-9/balancer-1-to-9.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    },
+    "red": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    },
+    "blue": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    },
+    "turbo": {
+      "splitters": "À renseigner",
+      "underground_belts": "À renseigner",
+      "belts": "À renseigner",
+      "compatible": "À renseigner"
+    }
+  }
 }
