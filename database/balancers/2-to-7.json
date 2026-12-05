@@ -8,7 +8,7 @@
   "origin": "community",
   "status": "theoretical",
   "game_version": "2.0.69",
-  "description": "Balancer classique. Dimensions annoncées par la fiche source : 8 × 6 cases. Plan de Raynquist, non testé dans ce projet.",
+  "description": "Balancer classique. Dimensions : 8 × 6 cases. Composition : 23 tapis, 8 répartiteurs et 2 tapis souterrains. Compatible avec les tapis rouges, bleus et turbo. Plan de Raynquist, non testé dans ce projet.",
   "sources": [
     {
       "label": "balancer book (fall 2025) — Raynquist",
@@ -19,28 +19,28 @@
   "image": "assets/balancers/2 to X/2-to-7/2-to-7.jpg",
   "statistics_by_tier": {
     "yellow": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 8,
+      "underground_belts": 2,
+      "belts": 23,
+      "compatible": "Non"
     },
     "red": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 8,
+      "underground_belts": 2,
+      "belts": 23,
+      "compatible": "Oui"
     },
     "blue": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 8,
+      "underground_belts": 2,
+      "belts": 23,
+      "compatible": "Oui"
     },
     "turbo": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 8,
+      "underground_belts": 2,
+      "belts": 23,
+      "compatible": "Oui"
     }
   }
 }
