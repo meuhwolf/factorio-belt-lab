@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "5-to-3",
+  "name": "5 vers 3 — balancer",
+  "inputs": 5,
+  "outputs": 3,
+  "kind": "belt",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 8 × 10 cases. Composition : 43 tapis, 10 répartiteurs et 4 tapis souterrains. Compatibilité souterraine : red, blue, turbo. Balancer équilibré, mais non TU. Plan de Raynquist, livre fall 2025, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "Raynquist's Belt Balancers Fall 2025 — fiche vérifiée",
+      "url": "https://www.factorioblueprints.org/belt-balancers/5-to-3-balancer/"
+    }
+  ],
+  "variants": {},
+  "image": "https://www.factorioblueprints.org/media/MED-BAL-balancer-5-to-3-full.webp",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": 10,
+      "underground_belts": 4,
+      "belts": 43,
+      "compatible": "Non"
+    },
+    "red": {
+      "splitters": 10,
+      "underground_belts": 4,
+      "belts": 43,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "splitters": 10,
+      "underground_belts": 4,
+      "belts": 43,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "splitters": 10,
+      "underground_belts": 4,
+      "belts": 43,
+      "compatible": "Oui"
+    }
+  }
+}
