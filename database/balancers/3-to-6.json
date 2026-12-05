@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "3-to-6",
+  "name": "3 vers 6 — balancer",
+  "inputs": 3,
+  "outputs": 6,
+  "kind": "belt",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 7 × 6 cases. Composition : 21 tapis, 7 répartiteurs et 2 tapis souterrains. Compatible avec les tapis jaunes, rouges, bleus et turbo. Plan de Raynquist, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "balancer book (fall 2025) — Raynquist",
+      "url": "https://factoriobin.com/post/cgn0od/32"
+    }
+  ],
+  "variants": {},
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-32.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": 7,
+      "underground_belts": 2,
+      "belts": 21,
+      "compatible": "Oui"
+    },
+    "red": {
+      "splitters": 7,
+      "underground_belts": 2,
+      "belts": 21,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "splitters": 7,
+      "underground_belts": 2,
+      "belts": 21,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "splitters": 7,
+      "underground_belts": 2,
+      "belts": 21,
+      "compatible": "Oui"
+    }
+  }
+}
