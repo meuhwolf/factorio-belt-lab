@@ -45,7 +45,7 @@ function card(item){
  const image=d.image||'';
  const notes=Array.isArray(d.notes)?d.notes:[];
  const tiers=d.variants?Object.entries(d.variants).filter(([,v])=>v.status!=='not_designed').map(([k])=>({yellow:'Jaune',red:'Rouge',blue:'Bleu',turbo:'Turbo'}[k]||k)):[];
- const imageBlock=image?'<figure class="photo" data-image="'+esc(image)+'"><img src="'+esc(BASE+'/'+image)+'" alt="Schéma '+esc(item.inputs)+' vers '+esc(item.outputs)+'" loading="lazy"></figure>':'<div class="photo no-image"><div><span>▧</span>Schéma à ajouter</div></div>';
+ const imageSrc=/^https?:\\/\\//i.test(image)?image:BASE+'/'+image;\n const imageBlock=image?'<figure class="photo" data-image="'+esc(imageSrc)+'"><img src="'+esc(imageSrc)+'" alt="Schéma '+esc(item.inputs)+' vers '+esc(item.outputs)+'" loading="lazy"></figure>':'<div class="photo no-image"><div><span>▧</span>Schéma à ajouter</div></div>';
  const note=notes.length?'<p>'+esc(notes[0])+'</p>':(pending?'<p>Fiche préparée ; le montage reste à concevoir.</p>':'<p>Fiche disponible dans le catalogue.</p>');
  const facts='<div class="facts"><span class="tag">'+item.inputs+' entrée'+(item.inputs>1?'s':'')+'</span><span class="tag">'+item.outputs+' sortie'+(item.outputs>1?'s':'')+'</span>'+(tiers.length?'<span class="tag">'+tiers.join(' · ')+'</span>':'')+'</div>';
  const extra=notes.length>1?'<details class="details"><summary>Notes de la fiche</summary><ul>'+notes.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul></details>':'';
