@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "4-to-6-tu",
+  "name": "4 vers 6 — balancer TU",
+  "inputs": 4,
+  "outputs": 6,
+  "kind": "throughput_unlimited",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 8 × 12 cases. Composition : 46 tapis, 13 répartiteurs et 12 tapis souterrains. Compatibilité souterraine : yellow, red, blue, turbo. Débit illimité (TU). Plan de Raynquist, livre fall 2025, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "balancer book (fall 2025) — Raynquist",
+      "url": "https://factoriobin.com/post/cgn0od/51"
+    }
+  ],
+  "variants": {},
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-51.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": 13,
+      "underground_belts": 12,
+      "belts": 46,
+      "compatible": "Oui"
+    },
+    "red": {
+      "splitters": 13,
+      "underground_belts": 12,
+      "belts": 46,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "splitters": 13,
+      "underground_belts": 12,
+      "belts": 46,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "splitters": 13,
+      "underground_belts": 12,
+      "belts": 46,
+      "compatible": "Oui"
+    }
+  }
+}
