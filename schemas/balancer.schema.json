@@ -48,7 +48,8 @@
       "enum": [
         "original",
         "community",
-        "adapted"
+        "adapted",
+        "unknown"
       ]
     },
     "status": {
@@ -57,7 +58,8 @@
         "theoretical",
         "simulated",
         "in_game_tested",
-        "rejected"
+        "rejected",
+        "awaiting_design"
       ]
     },
     "game_version": {
