@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "4-to-4-tu-corner",
+  "name": "4 vers 4 — balancer TU d’angle",
+  "inputs": 4,
+  "outputs": 4,
+  "kind": "throughput_unlimited",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 7 × 8 cases. Composition : 22 tapis, 6 répartiteurs et 6 tapis souterrains. Compatibilité souterraine : yellow, red, blue, turbo. Débit illimité (TU), version d’angle. Plan de Raynquist, livre fall 2025, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "balancer book (fall 2025) — Raynquist",
+      "url": "https://factoriobin.com/post/cgn0od/46"
+    }
+  ],
+  "variants": {},
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-46.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": 6,
+      "underground_belts": 6,
+      "belts": 22,
+      "compatible": "Oui"
+    },
+    "red": {
+      "splitters": 6,
+      "underground_belts": 6,
+      "belts": 22,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "splitters": 6,
+      "underground_belts": 6,
+      "belts": 22,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "splitters": 6,
+      "underground_belts": 6,
+      "belts": 22,
+      "compatible": "Oui"
+    }
+  }
+}
