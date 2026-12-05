@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "7-to-1",
+  "name": "7 vers 1 — balancer TU",
+  "inputs": 7,
+  "outputs": 1,
+  "kind": "throughput_unlimited",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 7 × 6 cases. Nombre de tapis, répartiteurs et tapis souterrains à relever depuis le blueprint original. Compatibilité souterraine : red, blue, turbo. Balancer throughput unlimited (TU). Plan de Raynquist, livre fall 2025, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "Raynquist's Belt Balancers Fall 2025 — fiche vérifiée",
+      "url": "https://www.factorioblueprints.org/belt-balancers/7-to-1-balancer/"
+    }
+  ],
+  "variants": {},
+  "image": "https://www.factorioblueprints.org/media/MED-BAL-balancer-7-to-1-full.webp",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": null,
+      "underground_belts": null,
+      "belts": null,
+      "compatible": "Non"
+    },
+    "red": {
+      "splitters": null,
+      "underground_belts": null,
+      "belts": null,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "splitters": null,
+      "underground_belts": null,
+      "belts": null,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "splitters": null,
+      "underground_belts": null,
+      "belts": null,
+      "compatible": "Oui"
+    }
+  }
+}
