@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "4-to-4-lane-corner",
+  "name": "4 vers 4 — balancer de voies d’angle",
+  "inputs": 4,
+  "outputs": 4,
+  "kind": "lane",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 9 × 8 cases. Composition : 26 tapis, 8 répartiteurs et 8 tapis souterrains. Compatibilité souterraine : yellow, red, blue, turbo. Balancement des deux voies, avec sortie en angle. Plan de Raynquist, livre fall 2025, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "balancer book (fall 2025) — Raynquist",
+      "url": "https://factoriobin.com/post/cgn0od/44"
+    }
+  ],
+  "variants": {},
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-44.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": 8,
+      "underground_belts": 8,
+      "belts": 26,
+      "compatible": "Oui"
+    },
+    "red": {
+      "splitters": 8,
+      "underground_belts": 8,
+      "belts": 26,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "splitters": 8,
+      "underground_belts": 8,
+      "belts": 26,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "splitters": 8,
+      "underground_belts": 8,
+      "belts": 26,
+      "compatible": "Oui"
+    }
+  }
+}
