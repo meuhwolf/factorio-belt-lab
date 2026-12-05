@@ -8,31 +8,31 @@
   "origin": "unknown",
   "status": "awaiting_design",
   "game_version": "2.0+ Space Age",
-  "description": "Composition renseignée : 13 tapis, 3 répartiteurs. Dimensions : 4 × 5. Compatible avec les quatre tiers de tapis. Le nombre de tapis souterrains reste à renseigner ; le plan détaillé n'est pas encore documenté.",
+  "description": "Composition renseignée : 13 tapis, 3 répartiteurs et aucun tapis souterrain. Dimensions : 4 × 5. Compatible avec les quatre tiers de tapis.",
   "variants": {},
   "image": "assets/balancers/1 to X/1-to-3/balancer-1-to-3.jpg",
   "statistics_by_tier": {
     "yellow": {
       "splitters": 3,
-      "underground_belts": "À renseigner",
+      "underground_belts": 0,
       "belts": 13,
       "compatible": "Oui"
     },
     "red": {
       "splitters": 3,
-      "underground_belts": "À renseigner",
+      "underground_belts": 0,
       "belts": 13,
       "compatible": "Oui"
     },
     "blue": {
       "splitters": 3,
-      "underground_belts": "À renseigner",
+      "underground_belts": 0,
       "belts": 13,
       "compatible": "Oui"
     },
     "turbo": {
       "splitters": 3,
-      "underground_belts": "À renseigner",
+      "underground_belts": 0,
       "belts": 13,
       "compatible": "Oui"
     }
