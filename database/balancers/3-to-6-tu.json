@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "3-to-6-tu",
+  "name": "3 vers 6 — balancer TU",
+  "inputs": 3,
+  "outputs": 6,
+  "kind": "throughput_unlimited",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Balancer throughput-unlimited. Dimensions : 9 × 12 cases. Composition : 50 tapis, 14 répartiteurs et 12 tapis souterrains. Compatible avec les tapis jaunes, rouges, bleus et turbo. Plan de Raynquist, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "balancer book (fall 2025) — Raynquist",
+      "url": "https://factoriobin.com/post/cgn0od/33"
+    }
+  ],
+  "variants": {},
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-33.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": 14,
+      "underground_belts": 12,
+      "belts": 50,
+      "compatible": "Oui"
+    },
+    "red": {
+      "splitters": 14,
+      "underground_belts": 12,
+      "belts": 50,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "splitters": 14,
+      "underground_belts": 12,
+      "belts": 50,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "splitters": 14,
+      "underground_belts": 12,
+      "belts": 50,
+      "compatible": "Oui"
+    }
+  }
+}
