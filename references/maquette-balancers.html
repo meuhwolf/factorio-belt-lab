@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Factorio Belt Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#17191b;--panel:#24292c;--panel2:#30373a;--line:#485156;--text:#f2f0e9;--muted:#aeb7ba;--orange:#e58b36}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px system-ui,Arial,sans-serif}
+header{background:#202528;border-bottom:1px solid var(--line);padding:20px max(16px,calc((100% - 1050px)/2))}
+.logo{font-size:12px;letter-spacing:.15em;font-weight:800;color:var(--orange)}h1{margin:4px 0 0;font-size:30px}
+main{max-width:1050px;margin:26px auto;padding:0 15px}
+.tabs{display:flex;border-bottom:1px solid var(--line);margin-bottom:20px}
+.tab{padding:12px 22px;background:transparent;color:var(--muted);border:0;border-bottom:3px solid transparent;font-size:16px;font-weight:700}
+.tab.active{color:var(--orange);border-bottom-color:var(--orange)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:20px}
+h2{font-size:21px;margin:0 0 16px}
+.searchrow{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:end}
+label{display:block;color:var(--muted);font-size:13px;margin-bottom:6px}
+select{width:100%;padding:12px;background:#171b1d;color:var(--text);border:1px solid var(--line);border-radius:6px;font-size:16px}
+button.search{padding:12px 24px;border:0;border-radius:6px;background:var(--orange);color:#17191b;font-weight:800;font-size:16px;cursor:pointer}
+button.search:hover{filter:brightness(1.1)}
+#message{color:var(--muted);margin:16px 0 0}
+.result{display:none;margin-top:22px;border-top:1px solid var(--line);padding-top:20px}
+.result h3{margin:0;font-size:24px}.sub{color:var(--muted);margin:4px 0 14px}
+.content{display:block}
+img{width:100%;max-height:420px;object-fit:contain;background:#171b1d;border:1px solid var(--line);border-radius:7px}
+.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.metric{background:#191e20;border:1px solid var(--line);border-radius:7px;padding:12px}
+.metric b{display:block;font-size:23px;color:var(--orange)}.metric span{color:var(--muted);font-size:13px}
+.compatibility{margin-top:18px}
+.compatibility h4{margin:0 0 10px;font-size:17px}
+.tier-list{display:flex;flex-wrap:wrap;gap:8px}
+.tier-item{display:flex;align-items:center;gap:8px;background:#191e20;border:1px solid var(--line);border-radius:7px;padding:9px 12px}
+.tier-item strong{font-size:14px}
+.tier-item span{color:var(--muted);font-size:13px}
+@media(max-width:650px){.searchrow{grid-template-columns:1fr}.content{grid-template-columns:1fr}header{padding:16px}h1{font-size:25px}.panel{padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="logo">FACTORIO • SPACE AGE</div><h1>Factorio Belt Lab</h1></header>
+<main>
+<nav class="tabs"><button class="tab active" type="button">Balancers</button></nav>
+<section class="panel">
+<h2>Rechercher un balancer</h2>
+<div class="searchrow">
+ <div><label for="inputs">Nombre d’entrées</label><select id="inputs"><option value="">Choisir</option><option value="1">1 entrée</option><option value="2">2 entrées</option></select></div>
+ <div><label for="outputs">Nombre de sorties</label><select id="outputs"><option value="">Choisir</option><option value="1">1 sortie</option><option value="2">2 sorties</option><option value="3">3 sorties</option><option value="4">4 sorties</option><option value="5">5 sorties</option><option value="6">6 sorties</option><option value="7">7 sorties</option><option value="8">8 sorties</option><option value="9">9 sorties</option></select></div>
+ <button class="search" id="search" type="button">Rechercher</button>
+</div>
+<p id="message">Choisis le nombre d’entrées et de sorties, puis appuie sur Rechercher.</p>
+<div class="result" id="result"></div>
+</section>
+</main>
+<script>
+const BASE='https://raw.githubusercontent.com/meuhwolf/factorio-belt-lab/main/';
+const names={yellow:'Jaune',red:'Rouge',blue:'Bleu',turbo:'Turbo'};
+let balancers=[];
+async function loadData(){
+ const msg=document.getElementById('message');
+ try{
+  const index=await fetch(BASE+'database/balancers/index.json').then(r=>{if(!r.ok)throw Error();return r.json()});
+  balancers=await Promise.all(index.items.map(async item=>fetch(BASE+item.file).then(r=>{if(!r.ok)throw Error();return r.json()})));
+  msg.textContent='Catalogue chargé. Choisis les entrées et les sorties pour trouver ton balancer.';
+ }catch(e){msg.textContent='Impossible de charger les données GitHub. Vérifie ta connexion Internet.';}
+}
+function search(){
+ const inputs=document.getElementById('inputs').value;
+ const outputs=document.getElementById('outputs').value;
+ const msg=document.getElementById('message');
+ const box=document.getElementById('result');
+ box.style.display='none';box.innerHTML='';
+ if(!inputs||!outputs){msg.textContent='Sélectionne le nombre d’entrées et de sorties.';return;}
+ const found=balancers.find(b=>String(b.inputs)===inputs&&String(b.outputs)===outputs);
+ if(!found){msg.textContent=`Aucun balancer ${inputs} vers ${outputs} n’est présent dans le catalogue.`;return;}
+ msg.textContent='Balancer trouvé !';
+ const s=found.statistics_by_tier||{};
+ const img=found.image?BASE+found.image.split('/').map(encodeURIComponent).join('/'):'';
+ const dims=found.variants?.yellow?.grid;
+ const dimText=dims?`${dims.width} × ${dims.height}`:(found.description?.match(/Dimensions?\s*:\s*([0-9]+\s*[×x]\s*[0-9]+)/i)?.[1]||'Non renseignées');
+ box.innerHTML=`
+ <h3>${found.name||`${inputs} vers ${outputs}`}</h3>
+ <div class="sub">${inputs} entrée(s) → ${outputs} sortie(s) · ${found.status||'Statut non renseigné'}</div>
+ <div class="content">
+  <div>${img?`<img src="${img}" alt="Image du balancer ${inputs} vers ${outputs}" onerror="this.style.display='none'">`:'<p>Image non disponible.</p>'}</div>
+  <div class="metrics">
+    <div class="metric"><b>${s.yellow?.belts??'—'}</b><span>Tapis</span></div>
+    <div class="metric"><b>${s.yellow?.splitters??'—'}</b><span>Répartiteurs</span></div>
+    <div class="metric"><b>${s.yellow?.underground_belts??'—'}</b><span>Tapis souterrains</span></div>
+    <div class="metric"><b>${dimText}</b><span>Dimensions</span></div>
+ </div>
+ <div class="compatibility">
+  <h4>Compatibilité</h4>
+  <div class="tier-list">
+   ${['yellow','red','blue','turbo'].map(k=>{const x=s[k]||{};return `<div class="tier-item"><strong>${names[k]}</strong><span>${x.compatible??'À renseigner'}</span></div>`}).join('')}
+  </div>
+ </div>`;
+ box.style.display='block';
+}
+document.getElementById('search').addEventListener('click',search);
+loadData();
+</script>
+</body></html>
