@@ -6,124 +6,88 @@
   "outputs": 1,
   "kind": "belt",
   "origin": "original",
-  "status": "theoretical",
+  "status": "documented",
   "game_version": "2.0+ Space Age",
-  "description": "Passage direct : une entrée alimente une sortie sans répartiteur. Les quatre tiers utilisent la même disposition.",
+  "description": "Baliseur 1 vers 1 : 6 tapis, 2 répartiteurs et 3 tapis souterrains. Dimensions : 3 × 6. Compatible avec les quatre tiers de tapis.",
   "variants": {
     "yellow": {
-      "status": "theoretical",
+      "status": "documented",
       "grid": {
-        "width": 1,
-        "height": 1
+        "width": 3,
+        "height": 6
       },
-      "entities": [
-        {
-          "id": "yellow-1",
-          "type": "transport_belt",
-          "name": "transport-belt",
-          "x": 0,
-          "y": 0,
-          "direction": "north"
-        }
-      ],
+      "entities": [],
       "metrics": {
-        "splitters": 0,
-        "belts": 1,
-        "underground_endpoints": 0
+        "splitters": 2,
+        "belts": 6,
+        "underground_endpoints": 3
       }
     },
     "red": {
-      "status": "theoretical",
+      "status": "documented",
       "grid": {
-        "width": 1,
-        "height": 1
+        "width": 3,
+        "height": 6
       },
-      "entities": [
-        {
-          "id": "red-1",
-          "type": "transport_belt",
-          "name": "fast-transport-belt",
-          "x": 0,
-          "y": 0,
-          "direction": "north"
-        }
-      ],
+      "entities": [],
       "metrics": {
-        "splitters": 0,
-        "belts": 1,
-        "underground_endpoints": 0
+        "splitters": 2,
+        "belts": 6,
+        "underground_endpoints": 3
       }
     },
     "blue": {
-      "status": "theoretical",
+      "status": "documented",
       "grid": {
-        "width": 1,
-        "height": 1
+        "width": 3,
+        "height": 6
       },
-      "entities": [
-        {
-          "id": "blue-1",
-          "type": "transport_belt",
-          "name": "express-transport-belt",
-          "x": 0,
-          "y": 0,
-          "direction": "north"
-        }
-      ],
+      "entities": [],
       "metrics": {
-        "splitters": 0,
-        "belts": 1,
-        "underground_endpoints": 0
+        "splitters": 2,
+        "belts": 6,
+        "underground_endpoints": 3
       }
     },
     "turbo": {
-      "status": "theoretical",
+      "status": "documented",
       "grid": {
-        "width": 1,
-        "height": 1
+        "width": 3,
+        "height": 6
       },
-      "entities": [
-        {
-          "id": "turbo-1",
-          "type": "transport_belt",
-          "name": "turbo-transport-belt",
-          "x": 0,
-          "y": 0,
-          "direction": "north"
-        }
-      ],
+      "entities": [],
       "metrics": {
-        "splitters": 0,
-        "belts": 1,
-        "underground_endpoints": 0
+        "splitters": 2,
+        "belts": 6,
+        "underground_endpoints": 3
       }
     }
   },
   "image": "assets/balancers/1 to X/1-to-1/balancer-1-to-1.jpg",
   "statistics_by_tier": {
     "yellow": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 2,
+      "underground_belts": 3,
+      "belts": 6,
+      "compatible": "Oui"
     },
     "red": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 2,
+      "underground_belts": 3,
+      "belts": 6,
+      "compatible": "Oui"
     },
     "blue": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 2,
+      "underground_belts": 3,
+      "belts": 6,
+      "compatible": "Oui"
     },
     "turbo": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 2,
+      "underground_belts": 3,
+      "belts": 6,
+      "compatible": "Oui"
     }
   }
 }
