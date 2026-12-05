@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "game_version_target": "Factorio 2.0+ Space Age",
-  "description": "Catalogue des balancers 1 vers X, 2 vers X, 3 vers X, 4 vers X, 5 vers X, 6 vers X et 7 vers X présents dans le dépôt.",
+  "description": "Catalogue des balancers 1 vers X, 2 vers X, 3 vers X, 4 vers X, 5 vers X, 6 vers X et 7 vers X présents dans le dépôt. Référence des fiches : livre Raynquist « balancer book (fall 2025) » sur FactorioBin.",
   "coverage": {
     "min_inputs": 1,
     "max_inputs": 7,
@@ -556,8 +556,26 @@
       "name": "6 vers 3 — balancer TU"
     },
     {
+      "id": "6-to-3-tu",
+      "file": "database/balancers/6-to-3-tu.json",
+      "inputs": 6,
+      "outputs": 3,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "6 vers 3 — balancer TU"
+    },
+    {
       "id": "6-to-4",
       "file": "database/balancers/6-to-4.json",
+      "inputs": 6,
+      "outputs": 4,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "6 vers 4 — balancer TU"
+    },
+    {
+      "id": "6-to-4-tu",
+      "file": "database/balancers/6-to-4-tu.json",
       "inputs": 6,
       "outputs": 4,
       "kind": "throughput_unlimited",
@@ -581,6 +599,24 @@
       "kind": "belt",
       "status": "theoretical",
       "name": "6 vers 6 — balancer"
+    },
+    {
+      "id": "6-to-6-corner",
+      "file": "database/balancers/6-to-6-corner.json",
+      "inputs": 6,
+      "outputs": 6,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "6 vers 6 — balancer d’angle"
+    },
+    {
+      "id": "6-to-6-lane",
+      "file": "database/balancers/6-to-6-lane.json",
+      "inputs": 6,
+      "outputs": 6,
+      "kind": "lane",
+      "status": "theoretical",
+      "name": "6 vers 6 — balancer de voies"
     },
     {
       "id": "6-to-7",
