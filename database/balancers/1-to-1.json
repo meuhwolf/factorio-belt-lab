@@ -8,86 +8,38 @@
   "origin": "original",
   "status": "documented",
   "game_version": "2.0+ Space Age",
-  "description": "Baliseur 1 vers 1 : 6 tapis, 2 répartiteurs et 3 tapis souterrains. Dimensions : 3 × 6. Compatible avec les quatre tiers de tapis.",
+  "description": "Baliseur 1 vers 1 : 6 tapis, 2 répartiteurs et 3 tapis souterrains. Dimensions : 3 × 6. Compatible avec les tapis rouges, bleus et turbo.",
   "variants": {
     "yellow": {
       "status": "documented",
-      "grid": {
-        "width": 3,
-        "height": 6
-      },
+      "grid": {"width": 3, "height": 6},
       "entities": [],
-      "metrics": {
-        "splitters": 2,
-        "belts": 6,
-        "underground_endpoints": 3
-      }
+      "metrics": {"splitters": 2, "belts": 6, "underground_endpoints": 3}
     },
     "red": {
       "status": "documented",
-      "grid": {
-        "width": 3,
-        "height": 6
-      },
+      "grid": {"width": 3, "height": 6},
       "entities": [],
-      "metrics": {
-        "splitters": 2,
-        "belts": 6,
-        "underground_endpoints": 3
-      }
+      "metrics": {"splitters": 2, "belts": 6, "underground_endpoints": 3}
     },
     "blue": {
       "status": "documented",
-      "grid": {
-        "width": 3,
-        "height": 6
-      },
+      "grid": {"width": 3, "height": 6},
       "entities": [],
-      "metrics": {
-        "splitters": 2,
-        "belts": 6,
-        "underground_endpoints": 3
-      }
+      "metrics": {"splitters": 2, "belts": 6, "underground_endpoints": 3}
     },
     "turbo": {
       "status": "documented",
-      "grid": {
-        "width": 3,
-        "height": 6
-      },
+      "grid": {"width": 3, "height": 6},
       "entities": [],
-      "metrics": {
-        "splitters": 2,
-        "belts": 6,
-        "underground_endpoints": 3
-      }
+      "metrics": {"splitters": 2, "belts": 6, "underground_endpoints": 3}
     }
   },
   "image": "assets/balancers/1 to X/1-to-1/balancer-1-to-1.jpg",
   "statistics_by_tier": {
-    "yellow": {
-      "splitters": 2,
-      "underground_belts": 3,
-      "belts": 6,
-      "compatible": "Oui"
-    },
-    "red": {
-      "splitters": 2,
-      "underground_belts": 3,
-      "belts": 6,
-      "compatible": "Oui"
-    },
-    "blue": {
-      "splitters": 2,
-      "underground_belts": 3,
-      "belts": 6,
-      "compatible": "Oui"
-    },
-    "turbo": {
-      "splitters": 2,
-      "underground_belts": 3,
-      "belts": 6,
-      "compatible": "Oui"
-    }
+    "yellow": {"splitters": 2, "underground_belts": 3, "belts": 6, "compatible": "Non"},
+    "red": {"splitters": 2, "underground_belts": 3, "belts": 6, "compatible": "Oui"},
+    "blue": {"splitters": 2, "underground_belts": 3, "belts": 6, "compatible": "Oui"},
+    "turbo": {"splitters": 2, "underground_belts": 3, "belts": 6, "compatible": "Oui"}
   }
 }
