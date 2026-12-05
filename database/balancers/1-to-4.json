@@ -1,28 +1,14 @@
 {
+  "id": "1-to-4",
   "schema_version": 1,
-  "id": "belt-1-4-pending",
-  "name": "1 vers 4 — à compléter",
+  "name": "1 vers 4",
   "inputs": 1,
   "outputs": 4,
   "kind": "belt",
+  "origin": "unknown",
   "status": "awaiting_design",
-  "notes": [
-    "Fichier préparé en attente du schéma réel.",
-    "Aucune géométrie ni performance n'est supposée."
-  ],
-  "variants": {
-    "yellow": {
-      "status": "not_designed"
-    },
-    "red": {
-      "status": "not_designed"
-    },
-    "blue": {
-      "status": "not_designed"
-    },
-    "turbo": {
-      "status": "not_designed"
-    }
-  },
-  "image": "assets/balancers/1-to-4/balancer-1-to-4.jpg"
+  "game_version": "2.0+ Space Age",
+  "description": "Fiche du balancer 1 vers 4. L'image est disponible dans le dépôt, mais la géométrie des entités, les variantes par niveau de tapis et les performances n'ont pas encore été documentées dans les données vérifiées. Aucune disposition n'est inventée.",
+  "variants": {},
+  "image": "assets/balancers/1 to X/1-to-4/balancer-1-to-4.jpg"
 }
