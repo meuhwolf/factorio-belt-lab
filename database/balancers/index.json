@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "game_version_target": "Factorio 2.0+ Space Age",
-  "description": "Catalogue des balancers 1 vers X et 2 vers X présents dans le dépôt.",
+  "description": "Catalogue des balancers 1 vers X, 2 vers X et 3 vers X présents dans le dépôt.",
   "coverage": {
     "min_inputs": 1,
-    "max_inputs": 2,
+    "max_inputs": 3,
     "min_outputs": 1,
     "max_outputs": 9,
     "tiers": [
@@ -167,6 +167,114 @@
       "kind": "belt",
       "status": "theoretical",
       "name": "2 vers 9 — balancer classique"
+    },
+    {
+      "id": "3-to-1",
+      "file": "database/balancers/3-to-1.json",
+      "inputs": 3,
+      "outputs": 1,
+      "kind": "belt",
+      "status": "awaiting_design",
+      "name": "3 vers 1 — balancer"
+    },
+    {
+      "id": "3-to-2",
+      "file": "database/balancers/3-to-2.json",
+      "inputs": 3,
+      "outputs": 2,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "3 vers 2 — balancer TU"
+    },
+    {
+      "id": "3-to-3-lane",
+      "file": "database/balancers/3-to-3-lane.json",
+      "inputs": 3,
+      "outputs": 3,
+      "kind": "lane",
+      "status": "theoretical",
+      "name": "3 vers 3 — balancer de voies"
+    },
+    {
+      "id": "3-to-3-tu",
+      "file": "database/balancers/3-to-3-tu.json",
+      "inputs": 3,
+      "outputs": 3,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "3 vers 3 — balancer TU"
+    },
+    {
+      "id": "3-to-3-tu-corner",
+      "file": "database/balancers/3-to-3-tu-corner.json",
+      "inputs": 3,
+      "outputs": 3,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "3 vers 3 — balancer TU d’angle"
+    },
+    {
+      "id": "3-to-4",
+      "file": "database/balancers/3-to-4.json",
+      "inputs": 3,
+      "outputs": 4,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "3 vers 4 — balancer TU"
+    },
+    {
+      "id": "3-to-5",
+      "file": "database/balancers/3-to-5.json",
+      "inputs": 3,
+      "outputs": 5,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "3 vers 5 — balancer"
+    },
+    {
+      "id": "3-to-6",
+      "file": "database/balancers/3-to-6.json",
+      "inputs": 3,
+      "outputs": 6,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "3 vers 6 — balancer"
+    },
+    {
+      "id": "3-to-6-tu",
+      "file": "database/balancers/3-to-6-tu.json",
+      "inputs": 3,
+      "outputs": 6,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "3 vers 6 — balancer TU"
+    },
+    {
+      "id": "3-to-7",
+      "file": "database/balancers/3-to-7.json",
+      "inputs": 3,
+      "outputs": 7,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "3 vers 7 — balancer"
+    },
+    {
+      "id": "3-to-8",
+      "file": "database/balancers/3-to-8.json",
+      "inputs": 3,
+      "outputs": 8,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "3 vers 8 — balancer"
+    },
+    {
+      "id": "3-to-9",
+      "file": "database/balancers/3-to-9.json",
+      "inputs": 3,
+      "outputs": 9,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "3 vers 9 — balancer"
     }
   ],
   "policy": "Les fiches ne contiennent que les informations disponibles. Les variantes sans géométrie documentée restent absentes."
