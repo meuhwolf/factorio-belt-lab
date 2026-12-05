@@ -124,6 +124,246 @@
     "image": {
       "type": "string",
       "description": "Chemin relatif vers le rendu réel du balancer dans le dépôt."
+    },
+    "statistics_by_tier": {
+      "type": "object",
+      "description": "Fiche commune de composition et de compatibilité pour chaque niveau de tapis.",
+      "required": [
+        "yellow",
+        "red",
+        "blue",
+        "turbo"
+      ],
+      "properties": {
+        "yellow": {
+          "type": "object",
+          "required": [
+            "splitters",
+            "underground_belts",
+            "belts",
+            "compatible"
+          ],
+          "properties": {
+            "splitters": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de répartiteurs."
+            },
+            "underground_belts": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de tapis souterrains."
+            },
+            "belts": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de tapis normaux."
+            },
+            "compatible": {
+              "type": "string",
+              "enum": [
+                "Oui",
+                "Non",
+                "À renseigner"
+              ],
+              "description": "Compatibilité avec ce niveau de tapis."
+            }
+          },
+          "additionalProperties": false
+        },
+        "red": {
+          "type": "object",
+          "required": [
+            "splitters",
+            "underground_belts",
+            "belts",
+            "compatible"
+          ],
+          "properties": {
+            "splitters": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de répartiteurs."
+            },
+            "underground_belts": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de tapis souterrains."
+            },
+            "belts": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de tapis normaux."
+            },
+            "compatible": {
+              "type": "string",
+              "enum": [
+                "Oui",
+                "Non",
+                "À renseigner"
+              ],
+              "description": "Compatibilité avec ce niveau de tapis."
+            }
+          },
+          "additionalProperties": false
+        },
+        "blue": {
+          "type": "object",
+          "required": [
+            "splitters",
+            "underground_belts",
+            "belts",
+            "compatible"
+          ],
+          "properties": {
+            "splitters": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de répartiteurs."
+            },
+            "underground_belts": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de tapis souterrains."
+            },
+            "belts": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de tapis normaux."
+            },
+            "compatible": {
+              "type": "string",
+              "enum": [
+                "Oui",
+                "Non",
+                "À renseigner"
+              ],
+              "description": "Compatibilité avec ce niveau de tapis."
+            }
+          },
+          "additionalProperties": false
+        },
+        "turbo": {
+          "type": "object",
+          "required": [
+            "splitters",
+            "underground_belts",
+            "belts",
+            "compatible"
+          ],
+          "properties": {
+            "splitters": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de répartiteurs."
+            },
+            "underground_belts": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de tapis souterrains."
+            },
+            "belts": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "const": "À renseigner"
+                }
+              ],
+              "description": "Nombre de tapis normaux."
+            },
+            "compatible": {
+              "type": "string",
+              "enum": [
+                "Oui",
+                "Non",
+                "À renseigner"
+              ],
+              "description": "Compatibilité avec ce niveau de tapis."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
     }
   },
   "$defs": {
