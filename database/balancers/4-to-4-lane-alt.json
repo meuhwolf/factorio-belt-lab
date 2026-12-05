@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "4-to-4-lane-alt",
+  "name": "4 vers 4 — balancer de voies (variante)",
+  "inputs": 4,
+  "outputs": 4,
+  "kind": "lane",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 6 × 11 cases. Composition : 28 tapis, 8 répartiteurs et 8 tapis souterrains. Compatibilité souterraine : yellow, red, blue, turbo. Variante de balancer de voies, qui équilibre les deux voies de chaque tapis. Plan de Raynquist, livre fall 2025, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "balancer book (fall 2025) — Raynquist",
+      "url": "https://factoriobin.com/post/cgn0od/43"
+    }
+  ],
+  "variants": {},
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-43.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": 8,
+      "underground_belts": 8,
+      "belts": 28,
+      "compatible": "Oui"
+    },
+    "red": {
+      "splitters": 8,
+      "underground_belts": 8,
+      "belts": 28,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "splitters": 8,
+      "underground_belts": 8,
+      "belts": 28,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "splitters": 8,
+      "underground_belts": 8,
+      "belts": 28,
+      "compatible": "Oui"
+    }
+  }
+}
