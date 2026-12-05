@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "6-to-6-corner",
+  "name": "6 vers 6 — balancer d’angle",
+  "inputs": 6,
+  "outputs": 6,
+  "kind": "belt",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 10 × 10 cases. Composition : 42 tapis, 14 répartiteurs et 11 tapis souterrains. Compatibilité : yellow, red, blue, turbo. Variante d’angle. Source : livre Raynquist « balancer book (fall 2025) » sur FactorioBin.",
+  "sources": [
+    {
+      "label": "Raynquist — 6-6 corner — FactorioBin Fall 2025",
+      "url": "https://factoriobin.com/post/cgn0od/76"
+    }
+  ],
+  "variants": {},
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-76.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "belts": 42,
+      "splitters": 14,
+      "underground_belts": 11,
+      "compatible": "Oui"
+    },
+    "red": {
+      "belts": 42,
+      "splitters": 14,
+      "underground_belts": 11,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "belts": 42,
+      "splitters": 14,
+      "underground_belts": 11,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "belts": 42,
+      "splitters": 14,
+      "underground_belts": 11,
+      "compatible": "Oui"
+    }
+  }
+}
