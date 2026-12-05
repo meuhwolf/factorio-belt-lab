@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "game_version_target": "Factorio 2.0+ Space Age",
-  "description": "Catalogue des balancers 1 vers X, 2 vers X, 3 vers X, 4 vers X, 5 vers X et 6 vers X présents dans le dépôt.",
+  "description": "Catalogue des balancers 1 vers X, 2 vers X, 3 vers X, 4 vers X, 5 vers X, 6 vers X et 7 vers X présents dans le dépôt.",
   "coverage": {
     "min_inputs": 1,
-    "max_inputs": 6,
+    "max_inputs": 7,
     "min_outputs": 1,
     "max_outputs": 12,
     "tiers": [
@@ -608,6 +608,87 @@
       "kind": "belt",
       "status": "theoretical",
       "name": "6 vers 9 — balancer"
+    },
+    {
+      "id": "7-to-1",
+      "file": "database/balancers/7-to-1.json",
+      "inputs": 7,
+      "outputs": 1,
+      "kind": "throughput_unlimited",
+      "status": "theoretical",
+      "name": "7 vers 1 — balancer TU"
+    },
+    {
+      "id": "7-to-2",
+      "file": "database/balancers/7-to-2.json",
+      "inputs": 7,
+      "outputs": 2,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "7 vers 2 — balancer"
+    },
+    {
+      "id": "7-to-3",
+      "file": "database/balancers/7-to-3.json",
+      "inputs": 7,
+      "outputs": 3,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "7 vers 3 — balancer"
+    },
+    {
+      "id": "7-to-4",
+      "file": "database/balancers/7-to-4.json",
+      "inputs": 7,
+      "outputs": 4,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "7 vers 4 — balancer"
+    },
+    {
+      "id": "7-to-5",
+      "file": "database/balancers/7-to-5.json",
+      "inputs": 7,
+      "outputs": 5,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "7 vers 5 — balancer"
+    },
+    {
+      "id": "7-to-6",
+      "file": "database/balancers/7-to-6.json",
+      "inputs": 7,
+      "outputs": 6,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "7 vers 6 — balancer"
+    },
+    {
+      "id": "7-to-7",
+      "file": "database/balancers/7-to-7.json",
+      "inputs": 7,
+      "outputs": 7,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "7 vers 7 — balancer"
+    },
+    {
+      "id": "7-to-8",
+      "file": "database/balancers/7-to-8.json",
+      "inputs": 7,
+      "outputs": 8,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "7 vers 8 — balancer"
+    },
+    {
+      "id": "7-to-9",
+      "file": "database/balancers/7-to-9.json",
+      "inputs": 7,
+      "outputs": 9,
+      "kind": "belt",
+      "status": "theoretical",
+      "name": "7 vers 9 — balancer"
     }
   ],
   "policy": "Les fiches ne contiennent que les informations disponibles. Les variantes sans géométrie documentée restent absentes."
