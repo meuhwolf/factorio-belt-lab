@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "id": "belt-1-2-single-splitter",
+  "id": "1-to-2",
   "name": "1 vers 2 — répartiteur simple",
   "inputs": 1,
   "outputs": 2,
@@ -8,14 +8,7 @@
   "origin": "original",
   "status": "theoretical",
   "game_version": "2.0+ Space Age",
-  "notes": [
-    "Disposition compacte : un répartiteur orienté sud, une entrée raccordée sur son côté gauche et deux sorties.",
-    "Le répartiteur distribue les objets en relation 1:1 entre les deux sorties lorsque les deux sorties peuvent accepter le flux.",
-    "Les deux voies sont conservées : la voie gauche de l'entrée alimente les voies gauches des sorties et la voie droite alimente les voies droites.",
-    "Les coordonnées sont les centres d'entités du blueprint Factorio, relatives au centre du répartiteur.",
-    "Géométrie préparée théoriquement ; import et test en jeu non encore effectués."
-  ],
-  "coordinate_system": "Factorio blueprint entity center coordinates; direction 4 = south in Factorio 2.0",
+  "description": "Disposition compacte avec un répartiteur orienté sud, une entrée et deux sorties. Le répartiteur distribue le flux en relation 1:1 lorsque les deux sorties peuvent accepter les objets. La géométrie est théorique et n'a pas encore été testée en jeu.",
   "variants": {
     "yellow": {
       "status": "theoretical",
@@ -25,47 +18,42 @@
       },
       "entities": [
         {
+          "id": "yellow-1",
           "type": "transport_belt",
           "name": "transport-belt",
           "x": -0.5,
           "y": -0.5,
-          "direction": "south",
-          "tier": "yellow",
-          "role": "input"
+          "direction": "south"
         },
         {
+          "id": "yellow-2",
           "type": "splitter",
           "name": "splitter",
           "x": 0,
           "y": 0.5,
-          "direction": "south",
-          "tier": "yellow",
-          "role": "split"
+          "direction": "south"
         },
         {
+          "id": "yellow-3",
           "type": "transport_belt",
           "name": "transport-belt",
           "x": -0.5,
           "y": 1.5,
-          "direction": "south",
-          "tier": "yellow",
-          "role": "output-left"
+          "direction": "south"
         },
         {
+          "id": "yellow-4",
           "type": "transport_belt",
           "name": "transport-belt",
           "x": 0.5,
           "y": 1.5,
-          "direction": "south",
-          "tier": "yellow",
-          "role": "output-right"
+          "direction": "south"
         }
       ],
       "metrics": {
         "splitters": 1,
         "belts": 3,
-        "underground_endpoints": 0,
-        "output_share": "1:1 when both outputs are available"
+        "underground_endpoints": 0
       }
     },
     "red": {
@@ -76,47 +64,42 @@
       },
       "entities": [
         {
+          "id": "red-1",
           "type": "transport_belt",
           "name": "fast-transport-belt",
           "x": -0.5,
           "y": -0.5,
-          "direction": "south",
-          "tier": "red",
-          "role": "input"
+          "direction": "south"
         },
         {
+          "id": "red-2",
           "type": "splitter",
           "name": "fast-splitter",
           "x": 0,
           "y": 0.5,
-          "direction": "south",
-          "tier": "red",
-          "role": "split"
+          "direction": "south"
         },
         {
+          "id": "red-3",
           "type": "transport_belt",
           "name": "fast-transport-belt",
           "x": -0.5,
           "y": 1.5,
-          "direction": "south",
-          "tier": "red",
-          "role": "output-left"
+          "direction": "south"
         },
         {
+          "id": "red-4",
           "type": "transport_belt",
           "name": "fast-transport-belt",
           "x": 0.5,
           "y": 1.5,
-          "direction": "south",
-          "tier": "red",
-          "role": "output-right"
+          "direction": "south"
         }
       ],
       "metrics": {
         "splitters": 1,
         "belts": 3,
-        "underground_endpoints": 0,
-        "output_share": "1:1 when both outputs are available"
+        "underground_endpoints": 0
       }
     },
     "blue": {
@@ -127,47 +110,42 @@
       },
       "entities": [
         {
+          "id": "blue-1",
           "type": "transport_belt",
           "name": "express-transport-belt",
           "x": -0.5,
           "y": -0.5,
-          "direction": "south",
-          "tier": "blue",
-          "role": "input"
+          "direction": "south"
         },
         {
+          "id": "blue-2",
           "type": "splitter",
           "name": "express-splitter",
           "x": 0,
           "y": 0.5,
-          "direction": "south",
-          "tier": "blue",
-          "role": "split"
+          "direction": "south"
         },
         {
+          "id": "blue-3",
           "type": "transport_belt",
           "name": "express-transport-belt",
           "x": -0.5,
           "y": 1.5,
-          "direction": "south",
-          "tier": "blue",
-          "role": "output-left"
+          "direction": "south"
         },
         {
+          "id": "blue-4",
           "type": "transport_belt",
           "name": "express-transport-belt",
           "x": 0.5,
           "y": 1.5,
-          "direction": "south",
-          "tier": "blue",
-          "role": "output-right"
+          "direction": "south"
         }
       ],
       "metrics": {
         "splitters": 1,
         "belts": 3,
-        "underground_endpoints": 0,
-        "output_share": "1:1 when both outputs are available"
+        "underground_endpoints": 0
       }
     },
     "turbo": {
@@ -178,47 +156,42 @@
       },
       "entities": [
         {
+          "id": "turbo-1",
           "type": "transport_belt",
           "name": "turbo-transport-belt",
           "x": -0.5,
           "y": -0.5,
-          "direction": "south",
-          "tier": "turbo",
-          "role": "input"
+          "direction": "south"
         },
         {
+          "id": "turbo-2",
           "type": "splitter",
           "name": "turbo-splitter",
           "x": 0,
           "y": 0.5,
-          "direction": "south",
-          "tier": "turbo",
-          "role": "split"
+          "direction": "south"
         },
         {
+          "id": "turbo-3",
           "type": "transport_belt",
           "name": "turbo-transport-belt",
           "x": -0.5,
           "y": 1.5,
-          "direction": "south",
-          "tier": "turbo",
-          "role": "output-left"
+          "direction": "south"
         },
         {
+          "id": "turbo-4",
           "type": "transport_belt",
           "name": "turbo-transport-belt",
           "x": 0.5,
           "y": 1.5,
-          "direction": "south",
-          "tier": "turbo",
-          "role": "output-right"
+          "direction": "south"
         }
       ],
       "metrics": {
         "splitters": 1,
         "belts": 3,
-        "underground_endpoints": 0,
-        "output_share": "1:1 when both outputs are available"
+        "underground_endpoints": 0
       }
     }
   }

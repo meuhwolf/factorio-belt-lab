@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "2-to-3",
+  "name": "2 vers 3 — balancer TU",
+  "inputs": 2,
+  "outputs": 3,
+  "kind": "throughput_unlimited",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "La source le décrit comme throughput-unlimited. Dimensions annoncées par la fiche source : 4 × 8 cases. Plan de Raynquist, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "balancer book (fall 2025) — Raynquist",
+      "url": "https://factoriobin.com/post/cgn0od/15"
+    }
+  ],
+  "variants": {},
+  "image": "assets/balancers/2 to X/2-to-3/2-to-3.jpg"
+}

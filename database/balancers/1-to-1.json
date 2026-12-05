@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "id": "belt-1-1-straight",
+  "id": "1-to-1",
   "name": "1 vers 1 — passage direct",
   "inputs": 1,
   "outputs": 1,
@@ -8,11 +8,7 @@
   "origin": "original",
   "status": "theoretical",
   "game_version": "2.0+ Space Age",
-  "notes": [
-    "Aucun répartiteur : une ligne droite conserve tout le débit de l'entrée.",
-    "Équilibrage trivial : l'unique sortie reçoit 100 % du flux disponible.",
-    "À confirmer en jeu avant de passer au statut in_game_tested."
-  ],
+  "description": "Passage direct : une entrée alimente une sortie sans répartiteur. Les quatre tiers utilisent la même disposition.",
   "variants": {
     "yellow": {
       "status": "theoretical",
@@ -22,7 +18,9 @@
       },
       "entities": [
         {
+          "id": "yellow-1",
           "type": "transport_belt",
+          "name": "transport-belt",
           "x": 0,
           "y": 0,
           "direction": "north"
@@ -31,9 +29,7 @@
       "metrics": {
         "splitters": 0,
         "belts": 1,
-        "underground_endpoints": 0,
-        "throughput_unlimited": true,
-        "output_share": "100%"
+        "underground_endpoints": 0
       }
     },
     "red": {
@@ -44,7 +40,9 @@
       },
       "entities": [
         {
+          "id": "red-1",
           "type": "transport_belt",
+          "name": "fast-transport-belt",
           "x": 0,
           "y": 0,
           "direction": "north"
@@ -53,9 +51,7 @@
       "metrics": {
         "splitters": 0,
         "belts": 1,
-        "underground_endpoints": 0,
-        "throughput_unlimited": true,
-        "output_share": "100%"
+        "underground_endpoints": 0
       }
     },
     "blue": {
@@ -66,7 +62,9 @@
       },
       "entities": [
         {
+          "id": "blue-1",
           "type": "transport_belt",
+          "name": "express-transport-belt",
           "x": 0,
           "y": 0,
           "direction": "north"
@@ -75,9 +73,7 @@
       "metrics": {
         "splitters": 0,
         "belts": 1,
-        "underground_endpoints": 0,
-        "throughput_unlimited": true,
-        "output_share": "100%"
+        "underground_endpoints": 0
       }
     },
     "turbo": {
@@ -88,7 +84,9 @@
       },
       "entities": [
         {
+          "id": "turbo-1",
           "type": "transport_belt",
+          "name": "turbo-transport-belt",
           "x": 0,
           "y": 0,
           "direction": "north"
@@ -97,11 +95,9 @@
       "metrics": {
         "splitters": 0,
         "belts": 1,
-        "underground_endpoints": 0,
-        "throughput_unlimited": true,
-        "output_share": "100%"
+        "underground_endpoints": 0
       }
     }
   },
-  "image": "assets/balancers/1-to-1/balancer-1-to-1.jpg"
+  "image": "assets/balancers/1 to X/1-to-1/balancer-1-to-1.jpg"
 }

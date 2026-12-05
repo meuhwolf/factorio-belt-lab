@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "game_version_target": "Factorio 2.0+ Space Age",
-  "description": "Catalogue des balancers conçus et vérifiés par tier.",
+  "description": "Catalogue des balancers documentés et illustrés dans le dépôt.",
   "coverage": {
     "min_inputs": 1,
-    "max_inputs": 9,
+    "max_inputs": 2,
     "min_outputs": 1,
     "max_outputs": 9,
     "tiers": [
@@ -16,7 +16,7 @@
   },
   "items": [
     {
-      "id": "belt-1-1-straight",
+      "id": "1-to-1",
       "file": "database/balancers/1-to-1.json",
       "inputs": 1,
       "outputs": 1,
@@ -25,7 +25,7 @@
       "name": "1 vers 1 — passage direct"
     },
     {
-      "id": "belt-1-2-single-splitter",
+      "id": "1-to-2",
       "file": "database/balancers/1-to-2.json",
       "inputs": 1,
       "outputs": 2,
@@ -34,98 +34,35 @@
       "name": "1 vers 2 — répartiteur simple"
     },
     {
-      "id": "1-to-3-tu-raynquist-prototype",
+      "id": "1-to-3",
       "file": "database/balancers/1-to-3.json",
       "inputs": 1,
       "outputs": 3,
-      "kind": "belt",
+      "kind": "throughput_unlimited",
       "status": "theoretical",
       "name": "1 vers 3 — répartiteur TU compact"
     },
     {
-      "id": "belt-1-4-pending",
-      "file": "database/balancers/1-to-4.json",
-      "inputs": 1,
-      "outputs": 4,
-      "kind": "belt",
-      "status": "awaiting_design",
-      "name": "1 vers 4 — à compléter"
-    },
-    {
-      "id": "belt-1-5-pending",
-      "file": "database/balancers/1-to-5.json",
-      "inputs": 1,
-      "outputs": 5,
-      "kind": "belt",
-      "status": "awaiting_design",
-      "name": "1 vers 5 — à compléter"
-    },
-    {
-      "id": "belt-1-6-pending",
-      "file": "database/balancers/1-to-6.json",
-      "inputs": 1,
-      "outputs": 6,
-      "kind": "belt",
-      "status": "awaiting_design",
-      "name": "1 vers 6 — à compléter"
-    },
-    {
-      "id": "belt-1-7-pending",
-      "file": "database/balancers/1-to-7.json",
-      "inputs": 1,
-      "outputs": 7,
-      "kind": "belt",
-      "status": "awaiting_design",
-      "name": "1 vers 7 — à compléter"
-    },
-    {
-      "id": "belt-1-8-pending",
-      "file": "database/balancers/1-to-8.json",
-      "inputs": 1,
-      "outputs": 8,
-      "kind": "belt",
-      "status": "awaiting_design",
-      "name": "1 vers 8 — à compléter"
-    },
-    {
-      "id": "belt-1-9-pending",
-      "file": "database/balancers/1-to-9.json",
-      "inputs": 1,
-      "outputs": 9,
-      "kind": "belt",
-      "status": "awaiting_design",
-      "name": "1 vers 9 — à compléter"
-    },
-    {
-      "id": "belt-2-2-lane",
-      "file": "database/balancers/2-2-lane.json",
+      "id": "2-to-2",
+      "file": "database/balancers/2-to-2.json",
       "inputs": 2,
       "outputs": 2,
-      "kind": "belt",
+      "kind": "lane",
       "status": "theoretical",
       "name": "2 vers 2 — balancer de voies"
     },
     {
-      "id": "belt-2-2-lane-corner",
-      "file": "database/balancers/2-2-lane-corner.json",
-      "inputs": 2,
-      "outputs": 2,
-      "kind": "belt",
-      "status": "theoretical",
-      "name": "2 vers 2 — balancer de voies en angle"
-    },
-    {
-      "id": "belt-2-3-tu",
-      "file": "database/balancers/2-3-tu.json",
+      "id": "2-to-3",
+      "file": "database/balancers/2-to-3.json",
       "inputs": 2,
       "outputs": 3,
-      "kind": "belt",
+      "kind": "throughput_unlimited",
       "status": "theoretical",
       "name": "2 vers 3 — balancer TU"
     },
     {
-      "id": "belt-2-4",
-      "file": "database/balancers/2-4.json",
+      "id": "2-to-4",
+      "file": "database/balancers/2-to-4.json",
       "inputs": 2,
       "outputs": 4,
       "kind": "belt",
@@ -133,17 +70,8 @@
       "name": "2 vers 4 — balancer classique"
     },
     {
-      "id": "belt-2-4-tu",
-      "file": "database/balancers/2-4-tu.json",
-      "inputs": 2,
-      "outputs": 4,
-      "kind": "belt",
-      "status": "theoretical",
-      "name": "2 vers 4 — balancer TU"
-    },
-    {
-      "id": "belt-2-5",
-      "file": "database/balancers/2-5.json",
+      "id": "2-to-5",
+      "file": "database/balancers/2-to-5.json",
       "inputs": 2,
       "outputs": 5,
       "kind": "belt",
@@ -151,8 +79,8 @@
       "name": "2 vers 5 — balancer classique"
     },
     {
-      "id": "belt-2-6",
-      "file": "database/balancers/2-6.json",
+      "id": "2-to-6",
+      "file": "database/balancers/2-to-6.json",
       "inputs": 2,
       "outputs": 6,
       "kind": "belt",
@@ -160,8 +88,8 @@
       "name": "2 vers 6 — balancer classique"
     },
     {
-      "id": "belt-2-7",
-      "file": "database/balancers/2-7.json",
+      "id": "2-to-7",
+      "file": "database/balancers/2-to-7.json",
       "inputs": 2,
       "outputs": 7,
       "kind": "belt",
@@ -169,8 +97,8 @@
       "name": "2 vers 7 — balancer classique"
     },
     {
-      "id": "belt-2-8",
-      "file": "database/balancers/2-8.json",
+      "id": "2-to-8",
+      "file": "database/balancers/2-to-8.json",
       "inputs": 2,
       "outputs": 8,
       "kind": "belt",
@@ -178,17 +106,8 @@
       "name": "2 vers 8 — balancer classique"
     },
     {
-      "id": "belt-2-8-tu",
-      "file": "database/balancers/2-8-tu.json",
-      "inputs": 2,
-      "outputs": 8,
-      "kind": "belt",
-      "status": "theoretical",
-      "name": "2 vers 8 — balancer TU"
-    },
-    {
-      "id": "belt-2-9",
-      "file": "database/balancers/2-9.json",
+      "id": "2-to-9",
+      "file": "database/balancers/2-to-9.json",
       "inputs": 2,
       "outputs": 9,
       "kind": "belt",
@@ -196,5 +115,5 @@
       "name": "2 vers 9 — balancer classique"
     }
   ],
-  "policy": "Un balancer n'est ajouté ici qu'après création de sa fiche détaillée. Le statut de chaque tier est suivi séparément."
+  "policy": "Les fiches ne contiennent que les informations disponibles. Les variantes sans géométrie documentée restent absentes."
 }

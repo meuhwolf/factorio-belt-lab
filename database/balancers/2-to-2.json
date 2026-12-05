@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "2-to-2",
+  "name": "2 vers 2 — balancer de voies",
+  "inputs": 2,
+  "outputs": 2,
+  "kind": "lane",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Équilibre également les deux voies de chaque tapis. Dimensions annoncées par la fiche source : 3 × 8 cases. Plan de Raynquist, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "balancer book (fall 2025) — Raynquist",
+      "url": "https://factoriobin.com/post/cgn0od/13"
+    }
+  ],
+  "variants": {},
+  "image": "assets/balancers/2 to X/2-to-2/2-to-2.jpg"
+}

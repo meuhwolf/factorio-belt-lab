@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "2-to-5",
+  "name": "2 vers 5 — balancer classique",
+  "inputs": 2,
+  "outputs": 5,
+  "kind": "belt",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Balancer classique. Dimensions annoncées par la fiche source : 5 × 8 cases. Plan de Raynquist, non testé dans ce projet.",
+  "sources": [
+    {
+      "label": "balancer book (fall 2025) — Raynquist",
+      "url": "https://factoriobin.com/post/cgn0od/18"
+    }
+  ],
+  "variants": {},
+  "image": "assets/balancers/2 to X/2-to-5/2-to-5.jpg"
+}
