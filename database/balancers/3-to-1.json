@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "id": "3-to-1",
+  "name": "3 vers 1 — balancer",
+  "inputs": 3,
+  "outputs": 1,
+  "kind": "belt",
+  "origin": "unknown",
+  "status": "awaiting_design",
+  "description": "Dimensions : 4 × 6 cases. Composition : 15 tapis, 3 répartiteurs et aucun tapis souterrain. Compatible avec les tapis rouges, bleus et turbo.",
+  "sources": [],
+  "variants": {},
+  "image": "assets/balancers/3 to X/3-to-1/3-to-1.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "splitters": 3,
+      "underground_belts": 0,
+      "belts": 15,
+      "compatible": "Non"
+    },
+    "red": {
+      "splitters": 3,
+      "underground_belts": 0,
+      "belts": 15,
+      "compatible": "Oui"
+    },
+    "blue": {
+      "splitters": 3,
+      "underground_belts": 0,
+      "belts": 15,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "splitters": 3,
+      "underground_belts": 0,
+      "belts": 15,
+      "compatible": "Oui"
+    }
+  }
+}
