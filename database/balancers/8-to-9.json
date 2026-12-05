@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "8-to-9",
+  "name": "8 vers 9 — balancer classique",
+  "inputs": 8,
+  "outputs": 9,
+  "kind": "belt",
+  "origin": "community",
+  "status": "theoretical",
+  "game_version": "2.0.69",
+  "description": "Dimensions : 11 × 16 cases. Composition : 90 tapis, 24 répartiteurs et 23 tapis souterrains. Compatibilité : blue, turbo. Balancer classique. Source : livre Raynquist « balancer book (fall 2025) » sur FactorioBin.",
+  "sources": [
+    {
+      "label": "Raynquist — 8-9 balancer — FactorioBin",
+      "url": "https://factoriobin.com/post/cgn0od/107"
+    }
+  ],
+  "variants": {},
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-107.jpg",
+  "statistics_by_tier": {
+    "yellow": {
+      "belts": null,
+      "splitters": null,
+      "underground_belts": null,
+      "compatible": "Non"
+    },
+    "red": {
+      "belts": null,
+      "splitters": null,
+      "underground_belts": null,
+      "compatible": "Non"
+    },
+    "blue": {
+      "belts": 90,
+      "splitters": 24,
+      "underground_belts": 23,
+      "compatible": "Oui"
+    },
+    "turbo": {
+      "belts": 90,
+      "splitters": 24,
+      "underground_belts": 23,
+      "compatible": "Oui"
+    }
+  }
+}
