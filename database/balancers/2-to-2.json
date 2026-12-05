@@ -8,7 +8,7 @@
   "origin": "community",
   "status": "theoretical",
   "game_version": "2.0.69",
-  "description": "Équilibre également les deux voies de chaque tapis. Dimensions annoncées par la fiche source : 3 × 8 cases. Plan de Raynquist, non testé dans ce projet.",
+  "description": "Équilibre également les deux voies de chaque tapis. Composition renseignée : 9 tapis, 4 répartiteurs et 3 tapis souterrains. Dimensions : 3 × 8. Compatible avec les tapis rouges, bleus et turbo. Plan de Raynquist, non testé dans ce projet.",
   "sources": [
     {
       "label": "balancer book (fall 2025) — Raynquist",
@@ -19,28 +19,28 @@
   "image": "assets/balancers/2 to X/2-to-2/2-to-2.jpg",
   "statistics_by_tier": {
     "yellow": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 4,
+      "underground_belts": 3,
+      "belts": 9,
+      "compatible": "Non"
     },
     "red": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 4,
+      "underground_belts": 3,
+      "belts": 9,
+      "compatible": "Oui"
     },
     "blue": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 4,
+      "underground_belts": 3,
+      "belts": 9,
+      "compatible": "Oui"
     },
     "turbo": {
-      "splitters": "À renseigner",
-      "underground_belts": "À renseigner",
-      "belts": "À renseigner",
-      "compatible": "À renseigner"
+      "splitters": 4,
+      "underground_belts": 3,
+      "belts": 9,
+      "compatible": "Oui"
     }
   }
 }
