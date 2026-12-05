@@ -8,38 +8,38 @@
   "origin": "community",
   "status": "theoretical",
   "game_version": "2.0.69",
-  "description": "Dimensions : 7 × 6 cases. Nombre de tapis, répartiteurs et tapis souterrains à relever depuis le blueprint original. Compatibilité souterraine : red, blue, turbo. Balancer throughput unlimited (TU). Plan de Raynquist, livre fall 2025, non testé dans ce projet.",
+  "description": "Dimensions : 7 × 6 cases. Composition : 19 tapis, 7 répartiteurs et 0 tapis souterrains. Compatibilité : yellow, red, blue, turbo. Débit illimité (TU). Source : livre Raynquist « balancer book (fall 2025) » sur FactorioBin.",
   "sources": [
     {
-      "label": "Raynquist's Belt Balancers Fall 2025 — fiche vérifiée",
-      "url": "https://www.factorioblueprints.org/belt-balancers/7-to-1-balancer/"
+      "label": "Raynquist — 7-1 — FactorioBin Fall 2025",
+      "url": "https://factoriobin.com/post/cgn0od/82"
     }
   ],
   "variants": {},
-  "image": "https://www.factorioblueprints.org/media/MED-BAL-balancer-7-to-1-full.webp",
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-82.jpg",
   "statistics_by_tier": {
     "yellow": {
-      "splitters": null,
-      "underground_belts": null,
-      "belts": null,
-      "compatible": "Non"
+      "belts": 19,
+      "splitters": 7,
+      "underground_belts": 0,
+      "compatible": "Oui"
     },
     "red": {
-      "splitters": null,
-      "underground_belts": null,
-      "belts": null,
+      "belts": 19,
+      "splitters": 7,
+      "underground_belts": 0,
       "compatible": "Oui"
     },
     "blue": {
-      "splitters": null,
-      "underground_belts": null,
-      "belts": null,
+      "belts": 19,
+      "splitters": 7,
+      "underground_belts": 0,
       "compatible": "Oui"
     },
     "turbo": {
-      "splitters": null,
-      "underground_belts": null,
-      "belts": null,
+      "belts": 19,
+      "splitters": 7,
+      "underground_belts": 0,
       "compatible": "Oui"
     }
   }
