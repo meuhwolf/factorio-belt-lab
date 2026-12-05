@@ -1,45 +1,45 @@
 {
   "schema_version": 1,
   "id": "7-to-8",
-  "name": "7 vers 8 — balancer",
+  "name": "7 vers 8 — balancer classique",
   "inputs": 7,
   "outputs": 8,
   "kind": "belt",
   "origin": "community",
   "status": "theoretical",
   "game_version": "2.0.69",
-  "description": "Dimensions : 8 × 16 cases. Nombre de tapis, répartiteurs et tapis souterrains à relever depuis le blueprint original. Compatibilité souterraine : red, blue, turbo. Balancer non TU. Plan de Raynquist, livre fall 2025, non testé dans ce projet.",
+  "description": "Dimensions : 8 × 16 cases. Composition : 58 tapis, 20 répartiteurs et 19 tapis souterrains. Compatibilité : red, blue, turbo. Balancer classique. Source : livre Raynquist « balancer book (fall 2025) » sur FactorioBin.",
   "sources": [
     {
-      "label": "Raynquist's Belt Balancers Fall 2025 — fiche vérifiée",
-      "url": "https://www.factorioblueprints.org/belt-balancers/7-to-8-balancer/"
+      "label": "Raynquist — 7-8 — FactorioBin Fall 2025",
+      "url": "https://factoriobin.com/post/cgn0od/89"
     }
   ],
   "variants": {},
-  "image": "https://www.factorioblueprints.org/media/MED-BAL-balancer-7-to-8-full.webp",
+  "image": "https://cdn.factoriobin.com/perma/bp/c/g/cgn0od-rvvyhi/fbin-cgn0od-89.jpg",
   "statistics_by_tier": {
     "yellow": {
+      "belts": null,
       "splitters": null,
       "underground_belts": null,
-      "belts": null,
       "compatible": "Non"
     },
     "red": {
-      "splitters": null,
-      "underground_belts": null,
-      "belts": null,
+      "belts": 58,
+      "splitters": 20,
+      "underground_belts": 19,
       "compatible": "Oui"
     },
     "blue": {
-      "splitters": null,
-      "underground_belts": null,
-      "belts": null,
+      "belts": 58,
+      "splitters": 20,
+      "underground_belts": 19,
       "compatible": "Oui"
     },
     "turbo": {
-      "splitters": null,
-      "underground_belts": null,
-      "belts": null,
+      "belts": 58,
+      "splitters": 20,
+      "underground_belts": 19,
       "compatible": "Oui"
     }
   }
