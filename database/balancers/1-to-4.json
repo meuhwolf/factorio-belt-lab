@@ -9,7 +9,47 @@
   "status": "awaiting_design",
   "game_version": "2.0+ Space Age",
   "description": "Composition renseignée : 5 tapis, 3 répartiteurs et aucun tapis souterrain. Dimensions : 4 × 4. Compatible avec les tapis rouges, bleus et turbo.",
-  "variants": {},
+  "variants": {
+    "red": {
+      "status": "theoretical",
+      "grid": {
+        "width": 4,
+        "height": 4
+      },
+      "entities": [],
+      "metrics": {
+        "splitters": 3,
+        "belts": 5,
+        "underground_endpoints": 0
+      }
+    },
+    "blue": {
+      "status": "theoretical",
+      "grid": {
+        "width": 4,
+        "height": 4
+      },
+      "entities": [],
+      "metrics": {
+        "splitters": 3,
+        "belts": 5,
+        "underground_endpoints": 0
+      }
+    },
+    "turbo": {
+      "status": "theoretical",
+      "grid": {
+        "width": 4,
+        "height": 4
+      },
+      "entities": [],
+      "metrics": {
+        "splitters": 3,
+        "belts": 5,
+        "underground_endpoints": 0
+      }
+    }
+  },
   "image": "assets/balancers/1 to X/1-to-4/balancer-1-to-4.jpg",
   "statistics_by_tier": {
     "yellow": {
