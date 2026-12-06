@@ -15,7 +15,7 @@ Les montages sont conçus pour être reproductibles en jeu. Aucune conception ne
 - `database/belt-tiers.json` : caractéristiques de référence des quatre tiers.
 - `database/balancers/index.json` : index des montages disponibles.
 - `database/balancers/` : données détaillées des montages, classées par nombre d'entrées et sorties.
-- `schemas/balancer.schema.json` : structure commune des fiches de balancers.
+- `schemas/balancer.schema.json` : structure commune des fiches de balancers.\n- `docs/cours-reseaux-circuits.md` : formation progressive aux réseaux de circuits Factorio (cours 1 à 4).
 
 ## Statuts
 
