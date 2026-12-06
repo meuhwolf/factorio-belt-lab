@@ -1,0 +1,82 @@
+# Formation Factorio — Réseaux de circuits
+
+Ces cours sont conçus pour être lus même sans avoir Factorio sous la main. Les exemples sont théoriques et pourront être reproduits dans le jeu plus tard.
+
+## Cours 1 — Les bases des réseaux de circuits
+
+Un réseau de circuits permet aux machines de partager des informations pour prendre des décisions : surveiller des coffres, commander des bras, piloter des pompes, gérer des trains ou afficher des alertes.
+
+### Fils rouge et vert
+- Les fils rouge et vert transportent des signaux.
+- Ce sont deux réseaux indépendants : leurs signaux ne se mélangent pas.
+- Les équipements reliés au même réseau partagent les informations qu'ils transmettent.
+
+### Les signaux
+Un signal est une information associée à une valeur numérique. Par exemple, un coffre transmet `Fer = 100`. Un autre coffre relié au même réseau transmet `Fer = 250` : le réseau voit alors `Fer = 350`.
+
+**À retenir :** le réseau transmet des nombres. Il ne déplace pas les objets et ne modifie pas le contenu des coffres.
+
+## Cours 2 — Comprendre les signaux
+
+Les signaux peuvent représenter des objets, des fluides, des couleurs, des lettres ou des symboles. Ils sont accompagnés d'une valeur numérique.
+
+| Équipement | Signal transmis |
+|---|---:|
+| Coffre A | Fer = 100 |
+| Coffre B | Fer = 250 |
+| Total réseau | Fer = 350 |
+
+Les signaux de même type provenant de plusieurs équipements connectés au même réseau s'additionnent. Fer et Cuivre restent deux signaux distincts.
+
+**À retenir :** rouge et vert sont séparés ; dans un même réseau, les valeurs d'un même signal s'additionnent.
+
+## Cours 3 — Les deux combinators essentiels
+
+### Combinator de décision (Decider)
+
+Il teste une condition sur les signaux reçus. Si elle est vraie, il transmet le ou les signaux configurés en sortie.
+
+Exemple : `Fer < 100 → Signal vert = 1`.
+
+| Stock de fer | Condition vraie ? | Sortie |
+|---:|---|---|
+| 50 | Oui | Signal vert = 1 |
+| 99 | Oui | Signal vert = 1 |
+| 100 | Non | Aucun signal |
+| 800 | Non | Aucun signal |
+
+### Combinator arithmétique (Arithmetic)
+
+Il effectue un calcul sur les signaux : addition, soustraction, multiplication, division, modulo, etc.
+
+Exemple : `Fer + Cuivre → Signal A`. Avec 200 fers et 100 cuivres, Signal A vaut 300.
+
+**À retenir :** le combinator de décision vérifie une condition ; l'arithmétique calcule une valeur.
+
+## Cours 4 — Each, Anything et Everything
+
+Les sélecteurs du jeu s'appellent `Each`, `Anything` et `Everything`. « ANY » était une façon raccourcie de dire « n'importe lequel » ; le nom affiché dans Factorio est bien `Anything`.
+
+### Each — chaque signal séparément
+
+`Each > 100 → Each` teste chaque type de signal séparément et transmet ceux qui satisfont la condition.
+
+| Signal reçu | Valeur | Résultat |
+|---|---:|---|
+| Fer | 200 | Transmis |
+| Cuivre | 50 | Ignoré |
+| Charbon | 800 | Transmis |
+
+### Anything — au moins un signal
+
+`Anything < 100 → Signal rouge = 1` : la condition est vraie si au moins un signal correspondant satisfait le test. Ici, le cuivre vaut 50 : le signal rouge est envoyé.
+
+### Everything — tous les signaux
+
+`Everything > 100 → Signal vert = 1` : la condition est vraie seulement si tous les signaux concernés satisfont le test. Ici, elle est fausse à cause du cuivre.
+
+**Important :** ces sélecteurs ont un comportement précis selon qu'ils sont utilisés en entrée ou en sortie du combinator. Les cas avancés seront détaillés dans un prochain cours.
+
+## Suite de la formation
+
+Les prochaines leçons couvriront les connexions entre combinators, les mémoires et impulsions, les lampes comme tableau de bord, puis des applications concrètes pour les stocks et les trains.
