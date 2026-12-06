@@ -77,6 +77,63 @@ Les sélecteurs du jeu s'appellent `Each`, `Anything` et `Everything`. « ANY »
 
 **Important :** ces sélecteurs ont un comportement précis selon qu'ils sont utilisés en entrée ou en sortie du combinator. Les cas avancés seront détaillés dans un prochain cours.
 
+
+## Cours 5 — Les conditions et les comparateurs
+
+Le combinator de décision permet de comparer un signal à une valeur ou à un autre signal. Les opérateurs disponibles comprennent :
+
+| Opérateur | Signification | Exemple |
+|---|---|---|
+| `=` | Égal à | Fer = 500 |
+| `≠` | Différent de | Fer ≠ 500 |
+| `>` | Supérieur à | Fer > 500 |
+| `<` | Inférieur à | Fer < 500 |
+| `≥` | Supérieur ou égal | Fer ≥ 500 |
+| `≤` | Inférieur ou égal | Fer ≤ 500 |
+
+### Exemple — surveiller un stock
+
+Un coffre transmet son contenu au réseau. Un combinator de décision configuré avec `Fer < 500` peut envoyer `Signal vert = 1` lorsque le stock de fer est inférieur à 500.
+
+| Stock de fer | Condition `Fer < 500` | Sortie |
+|---:|---|---|
+| 350 | Vraie | Signal vert = 1 |
+| 500 | Fausse | Aucun signal |
+| 700 | Fausse | Aucun signal |
+
+**À retenir :** une condition vraie déclenche la sortie configurée ; une condition fausse ne la déclenche pas.
+
+## Cours 6 — Contrôler les bras mécaniques avec les circuits
+
+Un bras mécanique peut être relié à un réseau rouge ou vert et recevoir une condition logique. Le coffre surveillé doit transmettre son contenu au même réseau pour que le circuit connaisse son stock.
+
+### Exemple — arrêter le remplissage d'un coffre
+
+On veut garder environ 500 plaques de fer dans un coffre.
+
+1. Le coffre transmet son contenu au réseau.
+2. Le bras mécanique est connecté au même réseau.
+3. Dans les paramètres du bras, on active le contrôle par réseau et on choisit `Fer < 500`.
+
+| Stock dans le coffre | Condition | Bras |
+|---:|---|---|
+| 350 | Vraie | Autorisé |
+| 499 | Vraie | Autorisé |
+| 500 | Fausse | Désactivé |
+| 700 | Fausse | Désactivé |
+
+Le bras peut aussi avoir un filtre d'objet. Le filtre choisit ce qu'il peut prendre ; la condition du réseau décide quand il peut fonctionner. Ces deux réglages sont complémentaires.
+
+**À retenir :** le circuit envoie une information de commande. Il ne déplace pas lui-même les objets : c'est le bras mécanique qui effectue le transfert.
+
+### Applications possibles
+
+- Limiter la quantité d'un objet dans un coffre.
+- Arrêter une production lorsque le stock est suffisant.
+- Déclencher une alerte lorsque le stock devient trop faible.
+- Réguler l'alimentation d'une chaîne de fabrication.
+
+
 ## Suite de la formation
 
 Les prochaines leçons couvriront les connexions entre combinators, les mémoires et impulsions, les lampes comme tableau de bord, puis des applications concrètes pour les stocks et les trains.
