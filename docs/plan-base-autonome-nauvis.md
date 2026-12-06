@@ -17,6 +17,7 @@ Objectifs :
 - Des installations dimensionnées à l'aide du calculateur Factorio du projet.
 - Une flotte de trains polyvalents, sans affectation permanente à une ressource particulière.
 - Une production électrique nucléaire mise en place tôt dès que la technologie et les ressources le permettent.
+- Des robots utilisés pour la construction et les réparations, mais pas pour la logistique des marchandises.
 
 ## 2. Décisions et idées retenues
 
@@ -116,6 +117,21 @@ Créer une salle de contrôle permettant de surveiller au minimum :
 Les voyants et panneaux doivent être lisibles et hiérarchiser les alertes : information, attention, critique.
 Les valeurs exactes et les moyens d'affichage seront définis pendant la conception.
 
+### 2.9 Robots : construction et réparations uniquement
+**Décision retenue :** utiliser les robots pour faciliter la construction et maintenir les installations en état, mais ne pas leur confier la logistique des ressources et des marchandises.
+
+Usages prévus :
+- Robots de construction pour poser les plans et agrandir les secteurs.
+- Robots de construction pour remplacer les éléments détruits ou endommagés.
+- Robots de construction pour réparer les murs, tourelles, rails, machines et autres infrastructures, avec les matériaux disponibles dans les coffres logistiques adaptés.
+
+Limite volontaire :
+- Pas de robots logistiques pour transporter les minerais, plaques, composants, munitions ou autres marchandises entre les secteurs.
+- Les flux de ressources entre les mines, les dépôts et les usines doivent être assurés par les trains et, à l'intérieur d'un secteur, par les tapis et les systèmes de production prévus.
+- Les robots ne doivent pas devenir un réseau de distribution qui remplace les trains.
+
+Il faudra prévoir des zones de construction/réparation avec les robots et les matériaux nécessaires, tout en séparant clairement ces besoins des stocks de production et du réseau ferroviaire.
+
 ### 2.8 Électricité : passer au nucléaire rapidement
 **Orientation retenue :** le nucléaire doit devenir une priorité de développement sur Nauvis. L'objectif est de mettre en place une production électrique nucléaire dès que la technologie, l'uranium et les ressources nécessaires sont disponibles, afin de disposer d'une alimentation importante pour l'expansion industrielle.
 
@@ -184,6 +200,7 @@ L'ordre ci-dessous est une feuille de route initiale. Il pourra être ajusté se
 - Construire et tester l'affectation des trains polyvalents.
 - Vérifier qu'un train peut enchaîner une autre mission ou retourner au dépôt s'il n'y a plus de demande.
 - Tester les livraisons automatiques et les cas où aucune ressource n'est disponible.
+- Vérifier que les robots logistiques ne sont pas utilisés pour transporter les marchandises ; la logistique inter-secteurs reste ferroviaire.
 
 ### Étape 6 — Automatiser les défenses
 - Sécuriser le périmètre et les avant-postes.
@@ -191,6 +208,7 @@ L'ordre ci-dessous est une feuille de route initiale. Il pourra être ajusté se
 - Relier les alertes aux lampes et aux demandes de trains.
 - Tester une livraison complète, puis une situation où le train ne peut pas venir.
 - Prévoir les réparations et le ravitaillement des avant-postes.
+- Mettre en place les robots de construction et les stocks de matériaux nécessaires aux réparations automatiques.
 
 ### Étape 7 — Construire le tableau de bord
 - Définir les signaux standardisés envoyés par chaque secteur.
@@ -213,6 +231,7 @@ Avant de partir explorer une autre planète pour une longue période, vérifier 
 - Les stocks critiques déclenchent des demandes cohérentes.
 - Les trains peuvent livrer les avant-postes et les défenses.
 - Les trains polyvalents savent prendre une autre mission ou retourner au dépôt.
+- Les robots de construction peuvent réparer et reconstruire les infrastructures sans assurer le transport des marchandises.
 - Les alertes permettent d'identifier rapidement une panne.
 - L'énergie dispose d'une marge suffisante et d'une solution de secours adaptée.
 - La centrale nucléaire a un approvisionnement fiable en combustible et en eau.
@@ -231,6 +250,7 @@ Ne pas figer ces choix avant d'en avoir discuté :
 - Système précis de demandes et de priorités de livraison.
 - Architecture exacte du dépôt et du dispatch des trains polyvalents.
 - Technologies et types de tourelles utilisés pour les défenses.
+- Organisation des roboports, couverture des robots de construction et emplacements des coffres de matériaux de réparation.
 - Présentation finale du tableau de bord.
 - Niveau de réserve souhaité pour chaque ressource critique.
 - Taille de la centrale nucléaire et marge de production visée.
