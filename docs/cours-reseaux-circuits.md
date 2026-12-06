@@ -134,6 +134,56 @@ Le bras peut aussi avoir un filtre d'objet. Le filtre choisit ce qu'il peut pren
 - Réguler l'alimentation d'une chaîne de fabrication.
 
 
-## Suite de la formation
 
-Les prochaines leçons couvriront les connexions entre combinators, les mémoires et impulsions, les lampes comme tableau de bord, puis des applications concrètes pour les stocks et les trains.
+## Cours 11 — Les afficheurs numériques et les panneaux de contrôle
+
+L'objectif est de rendre les informations de l'usine faciles à lire : stocks, production, trains, énergie et alertes.
+
+### Le principe d'un afficheur
+
+Un afficheur reçoit un signal du réseau logique et peut présenter une information. Par exemple, un coffre peut transmettre `Fer = 2500`.
+
+**Attention :** un panneau d'affichage (*Display Panel*) ne transforme pas automatiquement le contenu d'un coffre en grand compteur numérique. Il permet notamment d'afficher une icône et un texte avec des conditions. Pour présenter des quantités variables sous forme de chiffres, il faut prévoir un montage adapté avec les signaux et les afficheurs, ou utiliser un mod dédié selon le résultat recherché.
+
+### Afficher plusieurs ressources
+
+On peut organiser plusieurs informations dans un panneau de contrôle :
+
+| Ressource | Signal d'exemple |
+|---|---:|
+| Fer | 12 500 |
+| Cuivre | 8 200 |
+| Charbon | 4 800 |
+| Acier | 1 250 |
+
+Chaque valeur provient d'un signal différent. Les afficheurs doivent être connectés au réseau approprié et configurés pour montrer l'information voulue.
+
+### Messages et alertes conditionnels
+
+Un panneau peut présenter des messages selon des conditions, par exemple :
+- « Stock de fer suffisant »
+- « Stock de cuivre faible »
+- « Station de minerai disponible »
+- « Alerte : manque d'énergie »
+
+Les conditions peuvent être liées aux signaux reçus. Lorsque plusieurs messages conditionnels sont configurés, l'ordre des conditions compte : le panneau affiche le premier message correspondant.
+
+### Projet de centre de contrôle
+
+Un centre de contrôle peut regrouper :
+- Un indicateur pour chaque grande ressource.
+- Des alertes de production.
+- Un suivi des stations ferroviaires.
+- Un indicateur d'énergie.
+- Un suivi des ressources par planète.
+
+### Récapitulatif des équipements
+
+| Équipement | Fonction |
+|---|---|
+| Lampe | Indicateur lumineux |
+| Panneau d'affichage | Icône et message conditionnel |
+| Combinator | Calcule ou prend une décision |
+| Réseau logique | Transporte les informations |
+
+**À retenir :** les panneaux rendent les états de l'usine lisibles, tandis que les combinators préparent et traitent les signaux qui les pilotent.
