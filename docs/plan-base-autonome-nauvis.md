@@ -15,6 +15,8 @@ Objectifs :
 - Des circuits qui surveillent les stocks, déclenchent des demandes et remontent les alertes.
 - Un tableau de bord central qui donne une vue claire de l'état de la base.
 - Des installations dimensionnées à l'aide du calculateur Factorio du projet.
+- Une flotte de trains polyvalents, sans affectation permanente à une ressource particulière.
+- Une production électrique nucléaire mise en place tôt dès que la technologie et les ressources le permettent.
 
 ## 2. Décisions et idées retenues
 
@@ -37,7 +39,25 @@ Cette organisation reste une piste, pas encore un plan définitif.
 
 Objectif : éviter que les trains se bloquent et permettre d'ajouter de nouveaux secteurs au fil de l'expansion.
 
-### 2.3 Approvisionnement ferroviaire à la demande
+### 2.3 Flotte de trains polyvalents et dépôt
+**Décision de conception retenue :** tous les trains de la flotte auront le même format et ne seront pas dédiés définitivement à une ressource (pas de « train du cuivre », « train du charbon », etc.).
+
+Fonctionnement souhaité :
+1. Les trains disponibles attendent dans un dépôt.
+2. Une gare ou un secteur signale un besoin de livraison.
+3. Un train disponible est affecté à une mission pour aller chercher la ressource demandée.
+4. Le train livre la ressource à la gare qui en a besoin.
+5. À la fin de la livraison, le système vérifie s'il existe une autre mission.
+6. Si une autre mission est disponible, le train enchaîne sur cette mission.
+7. Si aucune mission n'est disponible, le train retourne au dépôt et attend.
+
+Tous les trains doivent avoir une longueur identique. Le dépôt sert de zone d'attente pour les trains inoccupés et de point de référence pour la gestion de la flotte.
+
+**Contrainte ferme :** conception en jeu de base, sans aucun mod, sur Nintendo Switch 2 avec Factorio Space Age.
+
+**Point technique à concevoir et tester :** les horaires et interruptions de planning de Factorio 2.0 peuvent aider à créer des itinéraires adaptatifs, mais ils ne suffisent pas à eux seuls à distribuer les ressources selon les demandes de l'usine. Il faudra étudier les conditions d'arrêt, les signaux de circuits, les limites de trains et l'organisation des gares pour construire le dispatch souhaité. Ne pas considérer le système comme résolu avant de l'avoir testé en partie.
+
+### 2.4 Approvisionnement ferroviaire à la demande
 Chaque secteur surveille ses stocks et peut signaler qu'il a besoin d'une ressource.
 Le réseau doit pouvoir acheminer les ressources disponibles vers les secteurs demandeurs, en utilisant les horaires, les conditions de gare et les limites de trains.
 
@@ -47,10 +67,11 @@ Il faudra prévoir :
 - Une gestion des gares sans demande pour éviter les trajets inutiles.
 - Un moyen de détecter une demande qui reste sans livraison.
 - Une solution de secours pour les ressources critiques.
+- Une façon d'éviter que plusieurs trains répondent inutilement à la même demande.
 
 Important : les circuits et les gares organisent la disponibilité et les demandes ; ils ne choisissent pas magiquement une destination pour un train. Le comportement dépendra aussi des horaires et de la disponibilité des gares.
 
-### 2.4 Défenses autonomes et ravitaillement en munitions
+### 2.5 Défenses autonomes et ravitaillement en munitions
 Les défenses doivent être pensées dès la conception des secteurs et des avant-postes.
 
 Idée déjà retenue :
@@ -70,7 +91,7 @@ Idée déjà retenue :
 
 Ne pas supposer que toutes les défenses consomment des munitions : le système devra être adapté au type de tourelle utilisé.
 
-### 2.5 Circuits : un cerveau par secteur
+### 2.6 Circuits : un cerveau par secteur
 Piste d'architecture à développer :
 - Chaque secteur possède un petit système local de contrôle.
 - Il surveille ses stocks, sa production, ses demandes et ses alertes.
@@ -79,7 +100,7 @@ Piste d'architecture à développer :
 
 Le tableau de bord central rassemble les informations ; il ne doit pas devenir un point unique qui empêche toute l'usine de fonctionner si un affichage ou un circuit central tombe en panne.
 
-### 2.6 Tableau de bord central
+### 2.7 Tableau de bord central
 Créer une salle de contrôle permettant de surveiller au minimum :
 
 | Rubrique | Informations à afficher |
@@ -95,6 +116,19 @@ Créer une salle de contrôle permettant de surveiller au minimum :
 Les voyants et panneaux doivent être lisibles et hiérarchiser les alertes : information, attention, critique.
 Les valeurs exactes et les moyens d'affichage seront définis pendant la conception.
 
+### 2.8 Électricité : passer au nucléaire rapidement
+**Orientation retenue :** le nucléaire doit devenir une priorité de développement sur Nauvis. L'objectif est de mettre en place une production électrique nucléaire dès que la technologie, l'uranium et les ressources nécessaires sont disponibles, afin de disposer d'une alimentation importante pour l'expansion industrielle.
+
+Préparation à prévoir :
+- Repérer et exploiter une source d'uranium.
+- Débloquer le traitement de l'uranium et la fabrication des cellules de combustible nucléaire.
+- Dimensionner le nombre de réacteurs, échangeurs de chaleur et turbines selon les besoins calculés.
+- Prévoir un approvisionnement fiable en eau et en combustible.
+- Surveiller la production et la consommation électrique depuis le tableau de bord.
+- Conserver une marge de sécurité et une alimentation de secours pendant la transition.
+
+Le nucléaire ne sera pas considéré comme une solution magique : il dépend de l'approvisionnement en uranium, de la fabrication des cellules de combustible, de l'eau et du bon fonctionnement des installations. On conservera les moyens de production déjà en place tant que la centrale nucléaire n'aura pas été construite, alimentée et testée de façon fiable.
+
 ## 3. Utilisation du calculateur Factorio
 
 Le calculateur du projet **meuhwolf/factorio-factory-planner** servira à préparer les installations avant leur construction.
@@ -108,6 +142,7 @@ Pour chaque secteur, calculer autant que possible :
 - Consommation et production électrique.
 - Débits à transporter par tapis et par train.
 - Marges de capacité et réserves.
+- Besoins électriques de la centrale nucléaire et capacité de production visée.
 
 Ne pas mélanger le code ou les données du calculateur avec le présent document de planification : ce document appartient au dépôt factorio-belt-lab, tandis que le calculateur reste dans son propre dépôt.
 
@@ -122,38 +157,48 @@ L'ordre ci-dessous est une feuille de route initiale. Il pourra être ajusté se
 - Prévoir l'énergie, les radars et les premières défenses.
 - Construire uniquement ce qui est nécessaire à la première base fonctionnelle.
 
-### Étape 2 — Mettre en place les premières productions
+### Étape 2 — Sécuriser et développer l'énergie
+- Maintenir une production électrique de départ fiable.
+- Préparer l'accès à l'uranium et au combustible nucléaire.
+- Construire la centrale nucléaire dès que les conditions technologiques et matérielles le permettent.
+- Tester l'approvisionnement en eau et en combustible, puis surveiller la production électrique.
+- Garder une solution de secours et ne pas supprimer trop tôt les anciennes installations.
+
+### Étape 3 — Mettre en place les premières productions
 - Organiser les productions de base.
 - Dimensionner les lignes avec le calculateur.
 - Séparer progressivement les secteurs qui doivent évoluer indépendamment.
 - Prévoir les points de chargement, déchargement et stockage.
 
-### Étape 3 — Construire le réseau ferroviaire
+### Étape 4 — Construire le réseau ferroviaire
 - Mettre en service l'axe principal et ses premiers embranchements.
 - Ajouter les gares des mines et des usines.
-- Tester les horaires, signaux ferroviaires, limites de trains et zones d'attente.
+- Définir le format commun des trains et construire le dépôt.
+- Tester les horaires, interruptions, signaux ferroviaires, limites de trains et zones d'attente.
 - Vérifier qu'une extension du réseau ne bloque pas les lignes existantes.
 
-### Étape 4 — Automatiser les stocks et les livraisons
+### Étape 5 — Automatiser les stocks et les livraisons
 - Installer les circuits de surveillance des coffres et entrepôts.
 - Définir les seuils bas, hauts et critiques.
 - Faire remonter les demandes des secteurs.
+- Construire et tester l'affectation des trains polyvalents.
+- Vérifier qu'un train peut enchaîner une autre mission ou retourner au dépôt s'il n'y a plus de demande.
 - Tester les livraisons automatiques et les cas où aucune ressource n'est disponible.
 
-### Étape 5 — Automatiser les défenses
+### Étape 6 — Automatiser les défenses
 - Sécuriser le périmètre et les avant-postes.
 - Installer les stocks de munitions et leur surveillance.
 - Relier les alertes aux lampes et aux demandes de trains.
 - Tester une livraison complète, puis une situation où le train ne peut pas venir.
 - Prévoir les réparations et le ravitaillement des avant-postes.
 
-### Étape 6 — Construire le tableau de bord
+### Étape 7 — Construire le tableau de bord
 - Définir les signaux standardisés envoyés par chaque secteur.
 - Créer les voyants et panneaux de chaque rubrique.
 - Afficher les alertes prioritaires et les demandes non satisfaites.
 - Vérifier que le tableau de bord reste compréhensible lorsque la base grandit.
 
-### Étape 7 — Fiabiliser et tester l'autonomie
+### Étape 8 — Fiabiliser et tester l'autonomie
 - Vérifier les réserves de ressources critiques.
 - Vérifier la robustesse de l'énergie et les solutions de secours.
 - Vérifier les trains, les gares, les ravitaillements et les défenses.
@@ -167,8 +212,10 @@ Avant de partir explorer une autre planète pour une longue période, vérifier 
 - Les ressources sont acheminées sans intervention manuelle constante.
 - Les stocks critiques déclenchent des demandes cohérentes.
 - Les trains peuvent livrer les avant-postes et les défenses.
+- Les trains polyvalents savent prendre une autre mission ou retourner au dépôt.
 - Les alertes permettent d'identifier rapidement une panne.
 - L'énergie dispose d'une marge suffisante et d'une solution de secours adaptée.
+- La centrale nucléaire a un approvisionnement fiable en combustible et en eau.
 - Les secteurs peuvent continuer à fonctionner même si un autre secteur est en difficulté.
 - Le tableau de bord donne une vision fiable de l'état général.
 
@@ -182,9 +229,11 @@ Ne pas figer ces choix avant d'en avoir discuté :
 - Emplacement et ordre des grands secteurs.
 - Liste des ressources transportées par train et règles de nommage des gares.
 - Système précis de demandes et de priorités de livraison.
+- Architecture exacte du dépôt et du dispatch des trains polyvalents.
 - Technologies et types de tourelles utilisés pour les défenses.
 - Présentation finale du tableau de bord.
 - Niveau de réserve souhaité pour chaque ressource critique.
+- Taille de la centrale nucléaire et marge de production visée.
 
 ## 7. Règle de travail du projet
 
